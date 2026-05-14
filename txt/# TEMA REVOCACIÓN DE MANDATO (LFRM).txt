@@ -1,0 +1,63 @@
+# TEMA: REVOCACIÓN DE MANDATO (LFRM)
+TEMA_REVOCACION_MANDATO = [
+    {
+        'id': 1,
+        'tema': 'Requisitos de Dispersión Ciudadana',
+        'dificultad': 'Alta',
+        'escenario': 'Un grupo promovente entrega solicitudes para iniciar el proceso de revocación de mandato del Presidente de la República. Tras la verificación, el INE determina que se alcanzó el 3.1% de la lista nominal nacional. Sin embargo, al revisar la dispersión geográfica, se observa que solo en 16 entidades federativas se alcanzó el 3% de la lista nominal local, mientras que en las otras 16 el apoyo fue del 2.9%. ¿Es procedente la convocatoria?',
+        'opciones': {
+            'a': 'Sí, porque el promedio nacional supera el 3% requerido por la Constitución.',
+            'b': 'No, porque la ley exige que el 3% de la lista nominal se alcance en al menos 17 entidades federativas.',
+            'c': 'Sí, siempre y cuando la diferencia en las entidades faltantes sea menor al 0.1%.',
+            'd': 'No, se requiere el 3% en las 32 entidades federativas para garantizar la representatividad.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 7, Fracción I de la LFRM: La solicitud debe estar respaldada por al menos el 3% de los ciudadanos inscritos en la lista nominal, siempre y cuando la solicitud corresponda a por lo menos 17 entidades federativas y que representen, como mínimo, el 3% de la lista nominal de cada una de ellas.',
+        'note_oro': 'Recuerda la regla 3-17-3: 3% nacional, en al menos 17 estados, con 3% local en cada uno.'
+    },
+    {
+        'id': 2,
+        'tema': 'Verificación y Garantía de Audiencia',
+        'dificultad': 'Compleja',
+        'escenario': 'Durante el proceso de verificación de firmas por parte del RFE, se detectan 50,000 registros de ciudadanos que fallecieron antes de la fecha de inicio de la captación de apoyos. Los promoventes alegan que no tuvieron acceso a la base de datos de defunciones y exigen que esas firmas se consideren válidas o se les permita sustituirlas. ¿Qué dictamina la LFRM?',
+        'opciones': {
+            'a': 'Se permite la sustitución de firmas si se comprueba que el error no fue doloso.',
+            'b': 'Los registros de ciudadanos fallecidos o con derechos suspendidos se descuentan y no computan para el porcentaje requerido.',
+            'c': 'El INE debe otorgar una prórroga de 10 días para captar nuevas firmas en lugar de las invalidadas.',
+            'd': 'Si las firmas con inconsistencias superan el 5%, se cancela todo el proceso de revocación.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 24 de la LFRM: No se computarán para el porcentaje de apoyo ciudadano los registros de ciudadanos que hayan causado baja del padrón electoral o aquellos cuyos derechos políticos estén suspendidos.',
+        'note_oro': 'El RFE no "sana" firmas; registros inválidos (muertos, bajas, duplicados) se eliminan del conteo final sin derecho a sustitución.'
+    },
+    {
+        'id': 3,
+        'tema': 'Vinculatoriedad del Proceso',
+        'dificultad': 'Alta',
+        'escenario': 'La jornada de revocación de mandato se lleva a cabo con éxito. Los resultados muestran que el 65% de los votantes optó por la revocación del mandato por pérdida de confianza. La participación ciudadana total fue del 41.2% de la lista nominal. ¿Cuáles son los efectos jurídicos de este resultado?',
+        'opciones': {
+            'a': 'El resultado es vinculante y el Presidente debe separarse del cargo de inmediato.',
+            'b': 'El resultado es informativo pero no vinculante, ya que no se alcanzó el 50% de participación.',
+            'c': 'Es vinculante, pero requiere la ratificación del Congreso de la Unión por mayoría absoluta.',
+            'd': 'No es vinculante porque, aunque superó el 40%, se requiere que el Tribunal Electoral valide que no hubo injerencia de partidos.'
+        },
+        'respuesta_correcta': 'a',
+        'fundamentación': 'Artículo 58 de la LFRM: Para que el proceso de revocación de mandato sea válido, deberá participar al menos el 40% de las personas inscritas en la lista nominal. La revocación solo procederá por mayoría absoluta.',
+        'note_oro': 'Umbral de vinculatoriedad: participación > 40% y mayoría absoluta (> 50%) de los votos emitidos.'
+    },
+    {
+        'id': 4,
+        'tema': 'Uso de Recursos Públicos y Propaganda',
+        'dificultad': 'Compleja',
+        'escenario': 'Un partido político nacional utiliza sus tiempos asignados en radio y televisión para promover la participación en la revocación de mandato, invitando a votar por la opción de "Que siga en el cargo". Al mismo tiempo, el INE lanza su campaña institucional de promoción. ¿Cuál de estas conductas es legal?',
+        'opciones': {
+            'a': 'Ambas son legales, ya que los partidos pueden fijar postura sobre temas de interés nacional.',
+            'b': 'Solo la campaña del INE es legal; los partidos políticos tienen prohibido utilizar sus tiempos en radio y TV para influir en la revocación.',
+            'c': 'Solo el partido es legal, porque el INE debe mantenerse neutral y no promover la participación.',
+            'd': 'Ninguna es legal, ya que durante el proceso debe haber silencio total de todas las instituciones y partidos.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 32 de la LFRM: El INE es la única autoridad encargada de la difusión. Los partidos políticos no podrán utilizar los tiempos en radio y televisión que les correspondan para difundir propaganda relativa a la revocación de mandato.',
+        'note_oro': 'Diferencia clave con procesos electorales: en la revocación, los partidos son espectadores, no protagonistas de la difusión.'
+    }
+]

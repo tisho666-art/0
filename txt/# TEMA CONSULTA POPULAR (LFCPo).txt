@@ -1,0 +1,63 @@
+# TEMA: CONSULTA POPULAR (LFCPo)
+TEMA_CONSULTA_POPULAR = [
+    {
+        'id': 1,
+        'tema': 'Iniciativa Ciudadana y Verificación del RFE',
+        'dificultad': 'Compleja',
+        'escenario': 'Un grupo de ciudadanos presenta una solicitud de consulta popular el 15 de septiembre. Al realizar la verificación, el INE detecta que el listado cuenta con el 2.1% de ciudadanos inscritos en la lista nominal, pero tras la compulsa del Registro Federal de Electores, se identifica que un 0.2% de las firmas corresponden a ciudadanos dados de baja por pérdida de vigencia y duplicados. ¿Cuál es el procedimiento legal a seguir según la LFCPo?',
+        'opciones': {
+            'a': 'La solicitud se desecha de inmediato por no cumplir con el umbral mínimo tras la depuración.',
+            'b': 'El INE otorga un plazo de 5 días naturales para que los promoventes subsanen las firmas inválidas.',
+            'c': 'El Presidente del Consejo General envía el informe detallado a la Cámara correspondiente; si no se alcanza el 2%, el Presidente de dicha Cámara la declara como asunto total y definitivamente concluido.',
+            'd': 'El RFE debe realizar una nueva compulsa física en los domicilios de los ciudadanos con firmas dudosas antes de emitir un dictamen final.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 28, Fracción V de la LFCPo: Si el informe indica que el número de ciudadanos es menor al 2%, el Presidente de la Cámara declarará la solicitud como asunto concluido sin admitir recurso alguno.',
+        'nota_oro': 'El umbral del 2% es inamovible tras la verificación del RFE; no hay periodos de prevención para "completar" firmas faltantes.'
+    },
+    {
+        'id': 2,
+        'tema': 'Restricciones de la Consulta Popular',
+        'dificultad': 'Alta',
+        'escenario': 'Se pretende organizar una consulta popular para decidir sobre la permanencia de las fuerzas armadas en tareas de seguridad pública y la modificación del sistema impositivo para productos de lujo. La Suprema Corte de Justicia de la Nación (SCJN) debe emitir su fallo sobre la constitucionalidad de la materia. Según la ley, ¿cuál es el criterio de validez?',
+        'opciones': {
+            'a': 'Es constitucional porque la seguridad pública es un tema de interés nacional.',
+            'b': 'Es inconstitucional porque la seguridad nacional y la materia fiscal/impositiva están explícitamente excluidas de consulta popular.',
+            'c': 'Es constitucional siempre y cuando la participación ciudadana supere el 40% de la lista nominal.',
+            'd': 'La materia de seguridad es válida, pero la fiscal debe ser aprobada previamente por el Congreso de la Unión.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 11, Fracciones III y IV de la LFCPo: No pueden ser objeto de consulta popular la seguridad nacional ni la materia fiscal e impositiva.',
+        'nota_oro': 'Temas de seguridad nacional, impuestos, derechos humanos y sistema electoral están blindados contra consultas populares.'
+    },
+    {
+        'id': 3,
+        'tema': 'Vinculatoriedad y Resultados',
+        'dificultad': 'Compleja',
+        'escenario': 'Tras la jornada de consulta popular, el INE reporta que la opción "SÍ" obtuvo el 92% de los votos. Sin embargo, la participación total fue del 38.5% de los ciudadanos inscritos en la lista nominal. El Ejecutivo Federal argumenta que, debido al amplio margen de victoria, el resultado debe ser aplicado por el Congreso. ¿Cuál es el estatus legal de este resultado?',
+        'opciones': {
+            'a': 'Es vinculante para los poderes Ejecutivo y Legislativo debido a la mayoría calificada del "SÍ".',
+            'b': 'No es vinculante, ya que la ley exige una participación de al menos el 40% de los ciudadanos inscritos en la lista nominal.',
+            'c': 'Es vinculante solo si el Tribunal Electoral valida la jornada pese a la baja participación.',
+            'd': 'El resultado es vinculante únicamente para el Poder Ejecutivo, pero no para el Legislativo.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 64 de la LFCPo: El resultado de la consulta popular tendrá efectos vinculantes para los poderes públicos cuando la participación total corresponda, al menos, al 40% de los ciudadanos inscritos en la lista nominal de electores.',
+        'nota_oro': 'Sin el 40% de participación de la Lista Nominal, la consulta es meramente informativa, sin importar el margen de victoria.'
+    },
+    {
+        'id': 4,
+        'tema': 'Difusión y Restricciones de Propaganda',
+        'dificultad': 'Alta',
+        'escenario': 'Durante el periodo de difusión de una consulta popular, un gobierno estatal contrata tiempo en radio para informar sobre sus logros en infraestructura, argumentando que no se menciona la consulta. Simultáneamente, un partido político promueve el "NO" en sus tiempos oficiales. ¿Quién está violando la ley?',
+        'opciones': {
+            'a': 'Ambos, ya que la propaganda gubernamental debe suspenderse y los partidos no pueden intervenir.',
+            'b': 'Solo el gobierno estatal, pues los partidos políticos tienen derecho a fijar postura en sus tiempos asignados.',
+            'c': 'Solo el partido político, porque el INE es la única autoridad autorizada para la difusión.',
+            'd': 'Ninguno, siempre y cuando no se utilicen recursos públicos para favorecer una opción.'
+        },
+        'respuesta_correcta': 'a',
+        'fundamentación': 'Artículos 40 y 41 de la LFCPo: Ninguna persona física o moral podrá contratar propaganda en radio y televisión dirigida a influir en la opinión. Además, durante el proceso de consulta debe suspenderse toda propaganda gubernamental.',
+        'nota_oro': 'El INE es la autoridad ÚNICA para la difusión de la consulta; partidos y gobiernos tienen prohibido contratar o usar tiempos para influir.'
+    }
+]

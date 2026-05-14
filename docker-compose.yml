@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  spen-app:
+    build: .
+    container_name: spen_streamlit_app
+    ports:
+      - "8501:8501"
+    restart: always  # Política de reinicio persistente
+    environment:
+      - TZ=America/Mexico_City # Ajusta a tu zona horaria
+    # Si requieres persistencia local de logs o base de datos en el futuro, descomenta abajo
+    # volumes:
+    #   - ./data:/app/data

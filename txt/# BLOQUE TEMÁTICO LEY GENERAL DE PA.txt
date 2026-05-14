@@ -1,0 +1,153 @@
+# BLOQUE TEMÁTICO: LEY GENERAL DE PARTIDOS POLÍTICOS (LGPP)
+TEMA_LGPP = [
+    {
+        'id': 1,
+        'tema': 'Constitución de Partidos - Asambleas Distritales',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Durante la asamblea para la constitución de un nuevo partido en una Junta Distrital, se registran 305 afiliados válidos. La representación del partido exige la expedición de la certificación al superar la base constitucional de 300 ciudadanos. Sin embargo, el padrón electoral verificado de ese distrito es de 135,000 electores.',
+        'opciones': {
+            'a': 'La asamblea es válida porque 300 ciudadanos es el umbral único indispensable a nivel distrital.',
+            'b': 'La asamblea es inválida, ya que aunque se superan los 300 ciudadanos, no se cumple con el mínimo del 0.26% del padrón electoral distrital (351 ciudadanos).',
+            'c': 'La asamblea se declara en reserva y se otorga un plazo de 10 días para que el partido acredite los 46 ciudadanos faltantes mediante asambleas supletorias.',
+            'd': 'La asamblea es válida y el Vocal Ejecutivo debe expedir la constancia, pero la Junta de General Ejecutiva realizará un descuento proporcional en el cómputo final.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 13, numeral 1, inciso a) de la LGPP: "Que en la asamblea se cuente con la asistencia de cuando menos 300 afiliados, que no podrán ser menores al 0.26% del padrón electoral del distrito..."',
+        'nota_oro': 'Para que la asamblea distrital sea válida, se requiere cumplir concurrentemente con el mínimo absoluto (300) y el umbral relativo (0.26% del padrón distrital).'
+    },
+    {
+        'id': 2,
+        'tema': 'Doble Afiliación en Partidos Políticos',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En los trabajos de verificación en sede distrital, la Vocalía del Registro Federal de Electores detecta que un ciudadano aparece en las listas de afiliados de un partido político ya con registro y, simultáneamente, en el padrón de una organización en vías de constitución. El ciudadano no ha emitido ninguna renuncia formal.',
+        'opciones': {
+            'a': 'Se anula la afiliación en ambas organizaciones y se da de baja al ciudadano del proceso de constitución.',
+            'b': 'Prevalece la afiliación del partido que ya cuenta con registro nacional, desechando el registro de la organización en formación.',
+            'c': 'Prevalece la afiliación que resulte ser la más reciente, perdiendo efectos la inscripción anterior.',
+            'd': 'La autoridad electoral debe requerir al ciudadano mediante un citatorio para que manifieste su voluntad en un plazo de 3 días.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 18, numeral 2 de la LGPP: "En el caso de que un ciudadano aparezca en los padrones de afiliados de más de un partido político o de un partido político y una organización ciudadana, prevalecerá la más reciente, perdiendo efectos las anteriores."',
+        'nota_oro': 'En conflictos de doble afiliación, el criterio temporal de actuación es determinante: siempre prevalece el registro más reciente sin necesidad de desahogar audiencias.'
+    },
+    {
+        'id': 3,
+        'tema': 'Fiscalización - Informes de Precampaña',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un aspirante a diputado federal concluye sus actividades de precampaña el día 10 de enero. Argumentando cuestiones logísticas y de acopio de facturas en una cabecera distrital alejada, su equipo financiero presenta el informe de gastos de precampaña ante el órgano competente el día 25 de enero.',
+        'opciones': {
+            'a': 'El informe fue presentado en tiempo, ya que cuenta con 30 días posteriores al término de la precampaña.',
+            'b': 'El informe es extemporáneo, puesto que el plazo límite establecido por la normativa es dentro de los 10 días siguientes a la conclusión de las precampañas.',
+            'c': 'Es válido siempre y cuando se presente al menos 15 días antes de la sesión de registro de candidaturas de la Junta Distrital.',
+            'd': 'El informe es extemporáneo por 5 días, pero la Comisión de Fiscalización solo aplicará una multa atenuada si no excedió los topes de gastos.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 79, numeral 1, inciso a), fracción III de la LGPP: "Los informes de precampaña... deberán ser presentados a más tardar dentro de los 10 días siguientes al de la conclusión de las precampañas."',
+        'nota_oro': 'El plazo de 10 días para la presentación de informes de precampaña es fatal, no susceptible de prórrogas logísticas.'
+    },
+    {
+        'id': 4,
+        'tema': 'Límites de Financiamiento Privado',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Durante el proceso electoral, el comité distrital de un partido recibe la donación de un simpatizante por un monto equivalente al 1.5% del tope de gasto para la elección presidencial inmediata anterior. El partido justifica que al ser una campaña federal en varios distritos, el monto global permite esta aportación.',
+        'opciones': {
+            'a': 'La aportación es completamente legal, dado que el límite global para simpatizantes es del 20% del tope de gasto presidencial.',
+            'b': 'La aportación es ilegal, ya que el límite anual de aportaciones de simpatizantes, en lo individual, tiene como límite el 0.5% del tope de gasto para la elección presidencial inmediata anterior.',
+            'c': 'La aportación debe reclasificarse como auto-financiamiento para evitar la penalización por exceder el tope del 1% individual.',
+            'd': 'Se aprueba la aportación si es en especie, pero se rechaza si se trata de una transferencia en efectivo.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 56, numeral 2, inciso d) de la LGPP: "El límite anual de las aportaciones de simpatizantes, en lo individual, tendrá como límite el 0.5% del tope de gasto para la elección presidencial inmediata anterior."',
+        'nota_oro': 'Independientemente del techo global del 20%, ninguna persona física o moral en su carácter de simpatizante puede aportar más del 0.5% individual.'
+    },
+    {
+        'id': 5,
+        'tema': 'Causales de Pérdida de Registro',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Concluidos los Cómputos Distritales de un proceso electoral federal ordinario, un Partido Político Nacional constata que obtuvo el 2.8% de la votación en la elección Presidencial, 2.9% en la elección de Senadores y 2.95% en la de Diputados. No obstante, en 15 elecciones locales concurrentes obtuvo más del 4%.',
+        'opciones': {
+            'a': 'Conserva su registro al promediar más del 3% combinando los resultados de las elecciones federales y las elecciones concurrentes locales.',
+            'b': 'Pierde su registro nacional por no obtener por lo menos el 3% de la votación válida emitida en alguna de las elecciones federales ordinarias.',
+            'c': 'Mantiene su registro condicionado, asumiendo la figura de "partido en prevención" durante los siguientes tres años.',
+            'd': 'Conserva su registro nacional al alcanzar la votación mínima en la elección de Diputados si se restan los votos nulos y candidatos no registrados del padrón.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 94, numeral 1, inciso b) de la LGPP: Son causas de pérdida de registro: "No obtener en la elección ordinaria inmediata anterior, por lo menos el tres por ciento de la votación válida emitida en alguna de las elecciones para diputados, senadores o Presidente de los Estados Unidos Mexicanos."',
+        'nota_oro': 'El umbral del 3% de la votación válida emitida (VVE) debe lograrse en al menos una elección puramente federal; el éxito local no subsana la deficiencia federal para partidos nacionales.'
+    },
+    {
+        'id': 6,
+        'tema': 'Obligaciones de Financiamiento - Liderazgo de las Mujeres',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'En su informe anual, un partido político comprueba que el equivalente al 3% de su financiamiento público se utilizó en el pago de pautas de redes sociales, inserciones en periódicos y propaganda impresa de sus candidatas mujeres durante el periodo exacto de las campañas electorales constitucionales.',
+        'opciones': {
+            'a': 'La comprobación es válida porque se invirtió directamente en potenciar la imagen de mujeres en contiendas electorales.',
+            'b': 'La comprobación es inválida. El porcentaje destinado al liderazgo político de las mujeres debe provenir del financiamiento ordinario y erogarse en capacitación, promoción y desarrollo, no en gasto de campañas.',
+            'c': 'Es válido parcialmente; el Instituto contabilizará el 50% de estos gastos para el rubro de liderazgo y el otro 50% como gasto de campaña.',
+            'd': 'Es inválido porque el porcentaje legal destinado al liderazgo político de las mujeres debe ser del 5%, no del 3%.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 51, numeral 1, inciso a), fracción IV de la LGPP: "Para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres, cada partido político deberá destinar anualmente, el tres por ciento del financiamiento público ordinario."',
+        'nota_oro': 'El recurso destinado al liderazgo de las mujeres es una etiqueta inamovible del gasto ordinario, quedando prohibido su desvío hacia la promoción electoral de campaña.'
+    },
+    {
+        'id': 7,
+        'tema': 'Procedimiento de Liquidación y Prevención',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'El Consejo General del INE ha determinado que un partido político nacional no alcanzó el umbral mínimo de votación. En consecuencia, entra en la fase de "prevención". El Vocal Ejecutivo de una de las entidades federativas con más bienes del partido propone designar inmediatamente a un auditor local para salvaguardar el patrimonio.',
+        'opciones': {
+            'a': 'La designación procede para evitar el ocultamiento o dilapidación de bienes muebles e inmuebles del partido en esa entidad.',
+            'b': 'La designación es ilegal. El nombramiento del interventor responsable del control y vigilancia del patrimonio durante la prevención corresponde exclusivamente a la Comisión de Fiscalización.',
+            'c': 'Solo procede si el auditor local actúa bajo la coordinación y el visto bueno de la Contraloría Interna del propio partido político.',
+            'd': 'Es facultad de los Consejos Locales designar a los responsables patrimoniales en sus respectivas jurisdicciones.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 97, numeral 1, inciso a) de la LGPP: "La Comisión de Fiscalización designará de inmediato a un interventor responsable del control y vigilancia directos del uso y destino de los recursos y bienes del partido..."',
+        'nota_oro': 'La fase de prevención y la designación de la intervención patrimonial recae como una atribución jerárquica y centralizada en la Comisión de Fiscalización del INE.'
+    },
+    {
+        'id': 8,
+        'tema': 'Justicia Intrapartidaria',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'En plena etapa de selección de candidatos, un aspirante acude directamente al Tribunal Electoral del Poder Judicial de la Federación (y paralelamente presenta un escrito a la Junta Distrital) alegando que la dirigencia de su partido le negó el registro interno de forma arbitraria, saltándose los órganos de su propio instituto político para "ahorrar tiempo".',
+        'opciones': {
+            'a': 'El TEPJF y la Junta Distrital deben atraer y resolver el asunto de manera expedita debido a la urgencia del proceso electoral.',
+            'b': 'Se debe desechar de plano, ya que es obligatorio que los militantes agoten primero los medios de justicia intrapartidaria que dictan los estatutos del partido antes de acudir al Tribunal.',
+            'c': 'El partido político será multado por la Junta Distrital y el candidato será registrado cautelarmente hasta que se resuelva el fondo.',
+            'd': 'El candidato pierde sus derechos políticos por intentar judicializar un proceso interno de autodeterminación partidaria.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 43, numeral 1, inciso e) de la LGPP: Entre los requisitos de los estatutos está "Establecer las instancias de resolución de conflictos internos... deberán agotar los medios partidistas de defensa... antes de acudir a las instancias jurisdiccionales electorales."',
+        'nota_oro': 'El principio de definitividad obliga a agotar sistemáticamente la justicia intrapartidaria (órgano colegiado del partido) antes de acceder a la justicia jurisdiccional electoral.'
+    },
+    {
+        'id': 9,
+        'tema': 'Financiamiento de Campaña - Fórmulas',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'En un año donde solamente se renueva la Cámara de Diputados a nivel federal, el área de prerrogativas de un partido calcula su presupuesto para gastos de campaña. Solicitan que se les asigne un monto equivalente al 50% de su financiamiento público ordinario.',
+        'opciones': {
+            'a': 'El cálculo es correcto; las prerrogativas de campaña siempre equivalen al 50% del financiamiento ordinario.',
+            'b': 'El cálculo es erróneo; en el año que se eligen solamente diputados federales, el monto para gastos de campaña equivale al 30% del financiamiento público ordinario.',
+            'c': 'El cálculo es incorrecto; deben recibir una bolsa que se distribuye conforme al número de electores por distrito de cada candidato.',
+            'd': 'El partido tiene derecho al 50% del ordinario más un bono de competitividad si son el partido mayoritario en la Cámara.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 51, numeral 1, inciso b), fracción II de la LGPP: "En el año en que se elijan solamente diputados federales, el equivalente al treinta por ciento del financiamiento público que para el sostenimiento de sus actividades ordinarias permanentes le corresponda en ese año."',
+        'nota_oro': 'La bolsa para gastos de campaña varía por el tipo de elección federal: 50% del gasto ordinario en años presidenciales y 30% en años de elección intermedia.'
+    },
+    {
+        'id': 10,
+        'tema': 'Coaliciones y Distribución de Votos',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Durante la sesión de escrutinio y cómputo del Consejo Distrital, los representantes de dos partidos que postularon al mismo candidato mediante la figura de Coalición exigen que los votos en los que el elector marcó los emblemas de ambos partidos aliados se distribuyan en un 50% para cada uno a fin de aumentar su votación nacional.',
+        'opciones': {
+            'a': 'El Consejo Distrital debe acceder, ya que la legislación permite la transferencia equitativa de los votos marcados en más de un emblema coaligado.',
+            'b': 'Es improcedente; la ley prohíbe explícitamente a los partidos celebrar acuerdos para la distribución de votos. Cada partido registrará únicamente los votos cruzados en su propio emblema.',
+            'c': 'El Presidente del Consejo Distrital debe anular los votos que tengan múltiples marcas, aun cuando pertenezcan a la misma coalición.',
+            'd': 'Se autoriza la petición, pero los votos solo contarán para el candidato y no se reflejarán en las asignaciones de Representación Proporcional de los partidos.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 87, numeral 12 de la LGPP: "Independientemente del tipo de elección, convenio y términos que en el mismo adopten los partidos coaligados, cada uno de ellos aparecerá con su propio emblema en la boleta electoral... Los votos se sumarán para el candidato de la coalición y contarán para cada uno de los partidos políticos para todos los efectos establecidos en esta Ley. En ningún caso se podrá transferir o distribuir votación mediante convenio de coalición."',
+        'nota_oro': 'La figura de "transferencia" o "distribución por convenio" de votos en coaliciones está estrictamente prohibida; el voto vale para la representación de cada partido según la marcación individual del elector.'
+    }
+]

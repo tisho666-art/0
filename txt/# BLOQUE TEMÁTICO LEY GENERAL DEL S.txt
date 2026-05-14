@@ -1,0 +1,153 @@
+# BLOQUE TEMÁTICO: LEY GENERAL DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL (LGSMIME)
+TEMA_LGSMIME = [
+    {
+        'id': 1,
+        'tema': 'Cómputo de Plazos durante Proceso Electoral',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Durante el mes de abril del año de la elección federal, la Junta Distrital notifica a un partido político una resolución a las 17:00 horas del día viernes. El representante legal presenta su Recurso de Revisión el día jueves de la semana siguiente a las 10:00 horas, argumentando que sábado y domingo son días inhábiles en la administración pública.',
+        'opciones': {
+            'a': 'El recurso es presentado en tiempo, ya que por supletoriedad se aplica la Ley Federal de Procedimiento Administrativo que descuenta fines de semana.',
+            'b': 'El recurso es extemporáneo. Durante los procesos electorales todos los días y horas son hábiles, por lo que el plazo de 4 días venció el martes a las 24:00 horas.',
+            'c': 'El recurso es válido porque la Junta Distrital no laboró el fin de semana, interrumpiendo el cómputo del plazo legal.',
+            'd': 'El recurso se admite bajo protesta, y la Junta Local decidirá si aplica el criterio pro persona para justificar el retraso.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 7, numeral 1 de la LGSMIME: "Durante los procesos electorales todos los días y horas son hábiles. Los plazos se computarán de momento a momento y si están señalados por días, éstos se considerarán de veinticuatro horas". En relación con el Art. 8 (plazo de 4 días).',
+        'nota_oro': 'En proceso electoral no existen días u horas inhábiles; el cómputo de los plazos es ininterrumpido y absoluto.'
+    },
+    {
+        'id': 2,
+        'tema': 'Efectos Suspensivos de los Medios de Impugnación',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un partido político interpone un medio de impugnación contra el acuerdo del Consejo Distrital que aprueba la lista de ubicación de casillas. El partido exige al Vocal Ejecutivo que suspenda inmediatamente los trabajos preparatorios en esas ubicaciones hasta que el Tribunal resuelva.',
+        'opciones': {
+            'a': 'El Vocal Ejecutivo debe conceder la suspensión provisional para evitar la consumación irreparable del acto.',
+            'b': 'Se debe suspender el acto únicamente si el partido deposita una fianza que garantice los posibles daños operativos al proceso electoral.',
+            'c': 'El acto no puede suspenderse. En ningún caso la interposición de los medios de impugnación en materia electoral produce efectos suspensivos.',
+            'd': 'El Consejo Distrital debe someter a votación la suspensión temporal del acuerdo impugnado.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 6, numeral 2 de la LGSMIME: "En ningún caso la interposición de los medios de impugnación previstos en esta ley producirá efectos suspensivos sobre el acto o la resolución impugnado".',
+        'nota_oro': 'El principio rector en el sistema de medios de impugnación electoral es la inexistencia de efectos suspensivos del acto reclamado.'
+    },
+    {
+        'id': 3,
+        'tema': 'Requisitos de la Demanda - Firma Autógrafa',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Faltando 10 minutos para que venza el plazo legal, el representante de un partido envía su escrito de demanda por correo electrónico institucional al Vocal Secretario de la Junta Distrital, indicando que presentará el original impreso con firma al día siguiente a primera hora.',
+        'opciones': {
+            'a': 'El medio de impugnación se admite, dando por presentado el escrito en tiempo, previniendo al partido para que entregue el original en 24 horas.',
+            'b': 'El medio se desecha de plano. El envío por correo electrónico simple carece de firma autógrafa y la ley sanciona esta omisión con el desechamiento sin posibilidad de prevención.',
+            'c': 'El Vocal Secretario debe imprimir el correo, certificar la hora de recepción y dar trámite regular al medio de impugnación.',
+            'd': 'Se tiene por no interpuesto, a menos que el correo contenga la firma escaneada del representante legal.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 9, numeral 1, inciso g) y numeral 3 de la LGSMIME: "Hacer constar el nombre y la firma autógrafa del promovente... Cuando el medio de impugnación... incumpla cualquiera de los requisitos previstos por los incisos a) o g) del párrafo 1 de este artículo, se desechará de plano".',
+        'nota_oro': 'La ausencia de firma autógrafa original en el escrito de demanda al momento de su presentación genera el desechamiento de plano, sin mediar requerimiento previo.'
+    },
+    {
+        'id': 4,
+        'tema': 'Trámite de Medios - Publicidad y Terceros Interesados',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'La Junta Distrital recibe un Recurso de Revisión un lunes a las 09:00 horas. El Vocal Secretario omite publicitarlo en los estrados argumentando que no afecta a terceros. Un candidato independiente se entera y se presenta el viernes a intentar comparecer como tercero interesado.',
+        'opciones': {
+            'a': 'El Vocal actuó correctamente; la publicidad es optativa a juicio de la autoridad responsable.',
+            'b': 'El candidato independiente puede comparecer en cualquier momento antes de que se dicte resolución definitiva.',
+            'c': 'La autoridad responsable incurre en responsabilidad, pues debe hacer del conocimiento público la presentación mediante cédula en estrados durante un plazo de 72 horas para que comparezcan los terceros interesados.',
+            'd': 'El candidato no puede comparecer porque los terceros interesados solo existen en los Juicios de Inconformidad.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 17, numeral 1, inciso b) de la LGSMIME: "La autoridad o el órgano partidista, según corresponda, que reciba un medio de impugnación... Deberá hacerlo del conocimiento público mediante cédula que durante un plazo de setenta y dos horas se fije en los estrados...".',
+        'nota_oro': 'La publicitación del medio de impugnación en estrados durante 72 horas es una obligación procesal ineludible de la autoridad receptora para salvaguardar el derecho de los terceros interesados.'
+    },
+    {
+        'id': 5,
+        'tema': 'Recurso de Revisión - Competencia de Resolución',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Durante la etapa de preparación de la elección, un partido impugna un acuerdo emitido por el Vocal Ejecutivo de la Junta Distrital 02. El partido interpone Recurso de Revisión y pide que lo resuelva inmediatamente la Sala Regional del Tribunal Electoral del Poder Judicial de la Federación.',
+        'opciones': {
+            'a': 'Es procedente, el TEPJF es la única autoridad con competencia para anular actos de los Vocales Ejecutivos Distritales.',
+            'b': 'Es improcedente la petición de resolución por la Sala Regional. Durante el proceso electoral, en la etapa de preparación, los recursos de revisión contra actos de los órganos distritales son resueltos por la Junta Local Ejecutiva correspondiente.',
+            'c': 'El recurso debe ser resuelto por el propio Consejo Distrital en su próxima sesión ordinaria.',
+            'd': 'El recurso de revisión lo resuelve exclusivamente el Consejo General del INE en plenitud de jurisdicción.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 36, numeral 2 de la LGSMIME: "Durante el proceso electoral, para la resolución de los recursos de revisión... Es competente para resolver los recursos de revisión interpuestos contra actos o resoluciones de los órganos distritales, la Junta Local Ejecutiva correspondiente".',
+        'nota_oro': 'La cadena impugnativa interna del INE determina que el Recurso de Revisión contra actos de órganos distritales lo resuelve su superior jerárquico inmediato: la Junta Local Ejecutiva.'
+    },
+    {
+        'id': 6,
+        'tema': 'Juicio de Inconformidad - Causales de Improcedencia y Oportunidad',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'A las 18:30 horas del día de la Jornada Electoral, un partido político presenta ante el Consejo Distrital un Juicio de Inconformidad (JIN) solicitando la nulidad de la votación recibida en la casilla 1200 Básica, argumentando dolo en el cómputo por parte de los funcionarios de casilla.',
+        'opciones': {
+            'a': 'La Junta Distrital debe admitirlo de inmediato para congelar el paquete electoral de dicha casilla.',
+            'b': 'El JIN es improcedente por prematuro. Este medio solo procede durante la etapa de resultados y declaraciones de validez, y la demanda debe presentarse dentro de los 4 días contados a partir del día siguiente de que concluya el cómputo distrital.',
+            'c': 'Es procedente tramitarlo como incidente en la casilla, y la autoridad responsable será el CAE asignado a la zona.',
+            'd': 'El partido debió interponer un Recurso de Apelación directamente ante la FEPADE.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 50, numeral 1 y Artículo 55, numeral 1, inciso b) de la LGSMIME: "El juicio de inconformidad sólo procederá para impugnar las determinaciones de las autoridades electorales federales... en los términos del artículo 50... la demanda deberá presentarse dentro de los cuatro días contados a partir del día siguiente de que concluya la práctica de los cómputos distritales".',
+        'nota_oro': 'El Juicio de Inconformidad (JIN) es inoperante durante la jornada electoral; su oportunidad procesal nace hasta el día siguiente en que concluyen formalmente los Cómputos Distritales.'
+    },
+    {
+        'id': 7,
+        'tema': 'Legitimación - Juicio para la Protección de los Derechos Político-Electorales (JDC)',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un ciudadano se presenta a la Junta Distrital exigiendo promover un "Recurso de Revisión" porque el Módulo de Atención Ciudadana (MAC) le negó la expedición de su credencial para votar por haber realizado el trámite de forma extemporánea.',
+        'opciones': {
+            'a': 'La Junta Distrital debe tramitar el Recurso de Revisión y turnarlo a la Junta Local.',
+            'b': 'La Junta debe reconducir el medio, ya que el ciudadano carece de legitimación para el Recurso de Revisión. El medio idóneo que puede promover el ciudadano por sí mismo y en forma individual para defender su derecho a votar es el Juicio para la Protección de los Derechos Político-Electorales (JDC).',
+            'c': 'El ciudadano debe afiliarse a un partido político para que éste presente el Recurso de Revisión a su nombre.',
+            'd': 'El escrito debe desecharse por notoriamente improcedente, al existir una imposibilidad material de imprimir la credencial.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 79, numeral 1, inciso a) de la LGSMIME: "El juicio para la protección de los derechos político-electorales, sólo procederá cuando el ciudadano por sí mismo y en forma individual, o a través de sus representantes legales, haga valer presuntas violaciones a sus derechos de votar y ser votado... Cuando habiendo cumplido con los requisitos y trámites... no obtenga oportunamente el documento que exija la ley electoral respectiva para ejercer el voto".',
+        'nota_oro': 'Los ciudadanos no tienen legitimación para promover Recursos de Revisión; su vía jurisdiccional para defender el derecho a votar (ej. negativa de credencial) es el JDC.'
+    },
+    {
+        'id': 8,
+        'tema': 'Obligaciones de la Autoridad Responsable en el Trámite',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Al vencer el plazo de 72 horas de publicidad en estrados de un Recurso de Apelación interpuesto ante el Consejo Distrital, el Vocal Ejecutivo decide enviar inmediatamente el expediente a la Sala del TEPJF, pero omite anexar su Informe Circunstanciado argumentando carga de trabajo por el proceso electoral.',
+        'opciones': {
+            'a': 'Es legal, el Informe Circunstanciado puede enviarse de manera posterior dentro de los siguientes 15 días.',
+            'b': 'Es ilegal; dentro de las 24 horas siguientes al vencimiento de las 72 horas, la autoridad responsable debe remitir el escrito original, el expediente completo y, obligatoriamente, el Informe Circunstanciado.',
+            'c': 'La Sala del TEPJF impondrá una multa al partido político por no exigir el Informe a la Junta Distrital.',
+            'd': 'El Informe Circunstanciado es un documento de cortesía institucional, su ausencia no afecta el proceso ni incumple la ley.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 18, numeral 1, inciso e) de la LGSMIME: "Dentro de las veinticuatro horas siguientes al vencimiento del plazo a que se refiere el inciso b) del párrafo 1 del artículo anterior, la autoridad... deberá remitir... el informe circunstanciado".',
+        'nota_oro': 'El Informe Circunstanciado no es optativo; es una obligación legal indelegable e ineludible que la autoridad responsable debe remitir al órgano resolutor junto con el expediente.'
+    },
+    {
+        'id': 9,
+        'tema': 'Causales de Desechamiento - Frivolidad y Agravios',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un partido político interpone un recurso donde únicamente manifiesta "El acuerdo de la Junta Distrital viola los artículos 1, 14 y 16 de la Constitución y esto daña a mi partido", sin narrar un solo hecho concreto que generó la violación ni explicar la afectación jurídica material.',
+        'opciones': {
+            'a': 'La autoridad resolutora debe suplir la deficiencia de la queja en su totalidad y construir los agravios a favor del partido.',
+            'b': 'Se previene al partido para que en 48 horas redacte detalladamente sus hechos y agravios.',
+            'c': 'El medio de impugnación se desecha de plano por no señalar hechos y agravios, constituyendo una demanda evidentemente frívola según la ley.',
+            'd': 'La Junta Distrital debe citar al representante partidista a una comparecencia oral para que explique verbalmente sus molestias.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 9, numeral 3 de la LGSMIME: "Cuando el medio de impugnación no se formule por escrito ante la autoridad correspondiente, carezca de firma autógrafa... no señale hechos y agravios, o resulte evidentemente frívolo, se desecha de plano".',
+        'nota_oro': 'La ausencia total de hechos y formulación de agravios en la demanda electoral actualiza inmediatamente el desechamiento de plano por frivolidad procesal.'
+    },
+    {
+        'id': 10,
+        'tema': 'Notificaciones Personales y por Estrados',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Al interponer un Recurso de Revisión, un partido político de nueva creación no señala domicilio en su escrito de demanda para recibir notificaciones en la ciudad sede del Consejo Distrital. El Vocal Secretario se traslada a la capital del estado a notificarlo en sus oficinas estatales.',
+        'opciones': {
+            'a': 'Es la actuación correcta para garantizar el derecho de audiencia e impartición de justicia.',
+            'b': 'Es incorrecto. Si el actor no señala domicilio en la ciudad sede de la autoridad competente, o el domicilio no resulta cierto, las notificaciones personales se harán por estrados.',
+            'c': 'La autoridad debe notificar por correo electrónico institucional de forma automática a la dirigencia nacional.',
+            'd': 'El recurso se desecha de plano inmediatamente por carecer de domicilio.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 27, numeral 6 de la LGSMIME: "Cuando los promoventes o comparecientes omitan señalar domicilio, éste no resulte cierto o se encuentre ubicado fuera de la ciudad en la que tenga su sede la autoridad que dicte las resoluciones... las notificaciones se practicarán por estrados".',
+        'nota_oro': 'La carga procesal de señalar un domicilio válido dentro de la ciudad sede de la autoridad recae en el promovente; su omisión se sanciona procesalmente practicando la notificación por estrados.'
+    }
+]

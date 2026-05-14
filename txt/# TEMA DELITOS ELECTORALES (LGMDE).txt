@@ -1,0 +1,63 @@
+# TEMA: DELITOS ELECTORALES (LGMDE)
+TEMA_DELITOS_ELECTORALES = [
+    {
+        'id': 1,
+        'tema': 'Alteración del Registro Federal de Electores',
+        'dificultad': 'Compleja',
+        'escenario': 'Un ciudadano acude a un Módulo de Atención Ciudadana (MAC) con documentos de identidad auténticos pero pertenecientes a otra persona, con el fin de obtener una credencial para votar con su propia fotografía pero con los datos del tercero. El sistema de biometría no detecta el duplicado de inmediato. Según el Artículo 13 de la LGMDE, ¿qué delito se está configurando y cuál es el sujeto activo?',
+        'opciones': {
+            'a': 'Es una falta administrativa grave que debe ser turnada al Órgano Interno de Control del INE.',
+            'b': 'Se configura el delito de alteración al Registro Federal de Electores, y el sujeto activo es el ciudadano que proporciona datos falsos.',
+            'c': 'El delito solo se configura si el ciudadano logra recoger la credencial y votar con ella en una jornada electoral.',
+            'd': 'Es un delito de usurpación de funciones, sancionado exclusivamente si el ciudadano es un servidor público.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 13, Fracción I de la LGMDE: Se impondrá de sesenta a doscientos días multa y prisión de tres a siete años a quien por sí o por interpósita persona participe en la alteración del Registro Federal de Electores, Padrón Electoral o Listado de Nominal, o participe en la expedición ilícita de una o más credenciales para votar.',
+        'nota_oro': 'El delito se consume desde el momento en que se proporcionan datos falsos o se intenta la alteración, no requiere que el ciudadano logre votar.'
+    },
+    {
+        'id': 2,
+        'tema': 'Uso Indebido de Datos Personales (Servidores Públicos)',
+        'dificultad': 'Alta',
+        'escenario': 'Un funcionario de la Junta Distrital con acceso a la base de datos del Padrón Electoral extrae una lista de ciudadanos que no han recogido su credencial para proporcionarla a un partido político, con el fin de que estos realicen visitas domiciliarias de persuasión. ¿Qué agravante establece la ley en este caso?',
+        'opciones': {
+            'a': 'No hay delito si el funcionario no recibió un pago económico por la información.',
+            'b': 'La pena se aumentará hasta en un tercio si el delito es cometido por un servidor público electoral.',
+            'c': 'La pena se aumenta hasta en una mitad si el responsable es un servidor público.',
+            'd': 'El funcionario solo puede ser destituido, pero no procesado penalmente si la información no fue publicada en medios.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 14 de la LGMDE: Al funcionario electoral que altere o participe en la expedición ilícita de credenciales o proporcione datos del Padrón, se le impondrá la pena que corresponda, la cual se aumentará hasta en una mitad.',
+        'nota_oro': 'Ser servidor público electoral es una agravante directa que eleva la pena un 50% sobre la base del delito común.'
+    },
+    {
+        'id': 3,
+        'tema': 'Coacción del Voto por Superiores Jerárquicos',
+        'dificultad': 'Compleja',
+        'escenario': 'Un jefe de departamento en una dependencia gubernamental condiciona la permanencia en el empleo de sus subordinados a cambio de que estos le entreguen una fotografía de su boleta electoral marcada a favor de un candidato específico. ¿Qué artículo de la LGMDE sanciona específicamente esta conducta?',
+        'opciones': {
+            'a': 'Artículo 7, por ser un delito cometido por cualquier ciudadano.',
+            'b': 'Artículo 11, por ser una conducta específica de servidores públicos que coaccionan subordinados.',
+            'c': 'Artículo 20, relativo a la violencia política de género.',
+            'd': 'Esta conducta no es delito si el empleado finalmente vota por quien él desea de forma secreta.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 11, Fracción I de la LGMDE: Se impondrá de doscientos a cuatrocientos días multa y prisión de dos a nueve años al servidor público que coaccione o amenace a sus subordinados para que voten y participen en eventos de proselitismo.',
+        'nota_oro': 'La coacción jerárquica es un delito de "ejecución instantánea" mediante la amenaza, sin importar si el subordinado cede o no.'
+    },
+    {
+        'id': 4,
+        'tema': 'Retención de Credenciales para Votar',
+        'dificultad': 'Alta',
+        'escenario': 'Durante la jornada electoral, un representante de partido político retiene las credenciales de un grupo de ciudadanos bajo el argumento de que "están verificando su autenticidad", impidiéndoles pasar a las urnas. ¿Es esta una conducta sancionable para el representante?',
+        'opciones': {
+            'a': 'No, los representantes de partido tienen facultades de vigilancia sobre la identidad de los votantes.',
+            'b': 'Sí, constituye un delito electoral la retención de una o más credenciales para votar sin causa legalmente justificada.',
+            'c': 'Solo es delito si el representante destruye físicamente las credenciales.',
+            'd': 'Solo se sanciona si el representante pertenece al mismo distrito donde se realiza la votación.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 7, Fracción IV de la LGMDE: Se impondrá de cincuenta a cien días multa y prisión de seis meses a tres años a quien recoja en cualquier tiempo, sin causa prevista por la ley, una o más credenciales para votar de los ciudadanos.',
+        'nota_oro': 'Nadie, salvo el INE en casos de canje o mandato judicial, puede retener tu credencial para votar.'
+    }
+]

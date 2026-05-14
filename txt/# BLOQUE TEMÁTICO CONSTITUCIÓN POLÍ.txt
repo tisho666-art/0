@@ -1,0 +1,753 @@
+# BLOQUE TEMÁTICO: CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS
+TEMA_CPEUM = [
+    {
+        'id': 1,
+        'tema': 'Pérdida de Registro de Partidos Políticos',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Tras los cómputos distritales de una elección federal intermedia, un partido nacional obtiene el 2.9% en la elección de diputados de mayoría relativa, pero alcanza un 3.5% en elecciones concurrentes locales en 18 estados. El partido solicita conservar su registro nacional argumentando presencia territorial mayoritaria.',
+        'opciones': {
+            'a': 'Conserva el registro al promediar más del 3% si se suman las votaciones locales y la federal.',
+            'b': 'Pierde el registro nacional, ya que el umbral del 3% debe obtenerse exclusivamente en alguna de las elecciones federales ordinarias para diputados, senadores o Presidente.',
+            'c': 'Mantiene el registro de forma condicionada y sus prerrogativas se reducen al 50%.',
+            'd': 'Conserva el registro si logra formar un grupo parlamentario con al menos 5 diputados de representación proporcional.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base I: "El partido político nacional que no obtenga, al menos, el tres por ciento del total de la votación válida emitida en cualquiera de las elecciones que se celebren para la renovación del Poder Ejecutivo o de las Cámaras del Congreso de la Unión, le será cancelado el registro..."',
+        'nota_oro': 'Para conservar el registro nacional, el 3% de la votación válida emitida debe lograrse estrictamente en elecciones federales, no locales.'
+    },
+    {
+        'id': 2,
+        'tema': 'Formación de Partidos - Intervención Gremial',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Durante una asamblea distrital constitutiva, el Vocal Ejecutivo observa que los 400 ciudadanos asistentes portan uniformes de un sindicato de maestros y fueron trasladados en autobuses pagados por la sección sindical. Los organizadores afirman que asisten en pleno ejercicio de sus derechos político-electorales individuales.',
+        'opciones': {
+            'a': 'La asamblea es válida porque la Constitución protege la libre asociación política de cualquier ciudadano independientemente de su profesión.',
+            'b': 'Se debe suspender la asamblea de inmediato y dar vista a la Fiscalía Especializada en Delitos Electorales.',
+            'c': 'La asamblea es inválida. La Constitución prohíbe la intervención de organizaciones gremiales o con objeto social diferente en la creación de partidos.',
+            'd': 'La asamblea es válida pero los gastos de traslado se contabilizarán a tope de campaña del nuevo partido.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Art. 41, Base I: "Quedan prohibidas la intervención de organizaciones gremiales o con objeto social diferente en la creación de partidos y cualquier forma de afiliación corporativa".',
+        'nota_oro': 'La afiliación corporativa y la intervención gremial están prohibidas constitucionalmente en la constitución de partidos políticos.'
+    },
+    {
+        'id': 3,
+        'tema': 'Financiamiento - Prevalencia de Recursos Públicos',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un partido político aprueba en sus estatutos que, para solventar sus campañas, el 60% de sus recursos provendrá de donaciones de sus militantes y simpatizantes (financiamiento privado), y el 40% del financiamiento público otorgado por el INE, argumentando ahorro al erario.',
+        'opciones': {
+            'a': 'Es legal, ya que fomenta el ahorro de recursos del Estado y la autofinanciación participativa.',
+            'b': 'Es inconstitucional, la ley suprema determina que el financiamiento público debe prevalecer sobre los de origen privado.',
+            'c': 'Es válido siempre y cuando ninguna donación individual rebase el 0.5% del tope de campaña.',
+            'd': 'Es inconstitucional porque el financiamiento privado solo puede usarse para actividades ordinarias, no para campañas.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base II: "La ley garantizará que los partidos políticos nacionales cuenten de manera equitativa con elementos para llevar a cabo sus actividades y señalará las reglas a que se sujetará el financiamiento... debiendo garantizar que los recursos públicos prevalezcan sobre los de origen privado".',
+        'nota_oro': 'Por mandato constitucional, el financiamiento público de los partidos políticos siempre debe ser mayor (prevalecer) frente al financiamiento privado global.'
+    },
+    {
+        'id': 4,
+        'tema': 'Fórmula de Financiamiento Ordinario',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En sesión del Consejo Distrital, un representante se queja de que el cálculo del presupuesto de su partido se hizo usando la Unidad de Medida y Actualización (UMA) en lugar del Salario Mínimo. Argumenta que esto reduce injustamente su financiamiento.',
+        'opciones': {
+            'a': 'Tiene razón, el financiamiento debe calcularse con el Salario Mínimo vigente en la Ciudad de México.',
+            'b': 'Es incorrecto, la Constitución establece que se multiplica el número de ciudadanos inscritos en el padrón electoral por el 65% del valor diario de la UMA.',
+            'c': 'Es incorrecto, la fórmula utiliza el padrón electoral multiplicado por el 50% de la UMA.',
+            'd': 'El representante tiene razón parcial; se usa la UMA solo para años no electorales, y el Salario Mínimo para años electorales.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base II, inciso a): "El financiamiento público para el sostenimiento de sus actividades ordinarias permanentes se fijará anualmente, multiplicando el número total de ciudadanos inscritos en el padrón electoral por el sesenta y cinco por ciento del valor diario de la Unidad de Medida y Actualización".',
+        'nota_oro': 'El cálculo del financiamiento ordinario es: Padrón Electoral x 65% de la UMA.'
+    },
+    {
+        'id': 5,
+        'tema': 'Propaganda - Adquisición de Radio y Televisión',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un candidato independiente a Diputado Federal decide comprar con sus propios recursos espacios publicitarios de 30 segundos en una televisora de señal abierta restringida (cable) a nivel local, argumentando que el INE no le asignó tiempos suficientes del Estado.',
+        'opciones': {
+            'a': 'Es legal, los candidatos independientes tienen derecho a adquirir tiempos al no recibir el mismo financiamiento que los partidos.',
+            'b': 'Es ilegal pero solo genera una multa; la televisora debe transmitir el anuncio al tratarse de un contrato mercantil privado.',
+            'c': 'Es inconstitucional. Ninguna persona puede contratar propaganda en radio y televisión dirigida a influir en las preferencias electorales.',
+            'd': 'Es legal si el contrato de transmisión se registró previamente en el Sistema Integral de Fiscalización del INE.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Art. 41, Base III, Apartado A: "Ninguna otra persona física o moral, sea a título propio o por cuenta de terceros, podrá contratar propaganda en radio y televisión dirigida a influir en las preferencias electorales...".',
+        'nota_oro': 'Existe una prohibición absoluta en la Constitución para la adquisición en radio y TV de propaganda político-electoral por cualquier actor, incluidos candidatos independientes.'
+    },
+    {
+        'id': 6,
+        'tema': 'Propaganda Gubernamental - Suspensión',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Durante la campaña electoral federal, el Ayuntamiento municipal difunde un spot de radio anunciando los logros de pavimentación del mes. El Alcalde defiende la emisión argumentando que el municipio no tiene elección concurrente este año.',
+        'opciones': {
+            'a': 'Es legal, la prohibición solo aplica para las autoridades federales durante elecciones federales.',
+            'b': 'Es inconstitucional. Durante el tiempo de campañas federales y locales se suspende la difusión de propaganda gubernamental de cualquier orden de gobierno.',
+            'c': 'Es legal si el spot no menciona el nombre del Alcalde ni el logotipo de su partido político.',
+            'd': 'Se permite únicamente si el Ayuntamiento avisó a la Junta Distrital Ejecutiva con 15 días de anticipación.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base III, Apartado C: "Durante el tiempo que comprendan las campañas electorales federales y locales y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental, tanto de los poderes federales, como de las entidades federativas, así como de los Municipios...".',
+        'nota_oro': 'La veda de propaganda gubernamental aplica a los tres órdenes de gobierno (federal, estatal, municipal) sin importar si tienen elección concurrente o no.'
+    },
+    {
+        'id': 7,
+        'tema': 'Excepciones a la Suspensión de Propaganda Gubernamental',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'En plena veda electoral por campaña, el Instituto Nacional de Salud Pública emite anuncios en radio sobre las medidas preventivas urgentes ante un brote de dengue en el distrito.',
+        'opciones': {
+            'a': 'Los anuncios deben ser suspendidos inmediatamente y sancionados por violar el principio de equidad.',
+            'b': 'Son legales porque las campañas de información de las autoridades educativas y de salud son excepciones constitucionales a la suspensión.',
+            'c': 'Son legales solo si cuentan con la autorización previa del Tribunal Electoral del Poder Judicial de la Federación.',
+            'd': 'Deben ser sustituidos por pautas del INE promoviendo el voto informado.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base III, Apartado C: "Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia".',
+        'nota_oro': 'Educación, salud, protección civil y autoridades electorales son las únicas materias exentas de la suspensión de propaganda gubernamental.'
+    },
+    {
+        'id': 8,
+        'tema': 'Tiempos del Estado - Administración Exclusiva',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un Instituto Electoral Local (OPLE) negocia directamente con las estaciones de radio locales la transmisión de pautas para los candidatos a la gubernatura, argumentando que al ser una elección puramente local, tienen soberanía operativa.',
+        'opciones': {
+            'a': 'Es correcto, en elecciones locales los OPLEs administran sus propios tiempos de Estado en radio y TV.',
+            'b': 'Es inconstitucional, el INE es la única autoridad administradora del tiempo que corresponda al Estado en radio y televisión destinado a sus propios fines y a los de otras autoridades electorales.',
+            'c': 'Es válido siempre y cuando el OPLE firme un convenio de colaboración con la Secretaría de Gobernación (SEGOB).',
+            'd': 'Es legal si el OPLE paga una tarifa de recuperación a las concesionarias.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base III, Apartado A: "El Instituto Nacional Electoral será la única autoridad administradora del tiempo que corresponda al Estado en radio y televisión destinado a sus propios fines y a los de otras autoridades electorales...".',
+        'nota_oro': 'La administración de los tiempos del Estado en radio y TV es monopolio exclusivo del INE, incluso para elecciones de ámbito local.'
+    },
+    {
+        'id': 9,
+        'tema': 'Duración de Campañas y Precampañas',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Para la renovación exclusiva de la Cámara de Diputados, el Consejo General aprueba campañas de 90 días y precampañas de 60 días para fomentar la participación ciudadana.',
+        'opciones': {
+            'a': 'Es legal, el Consejo General del INE tiene la facultad de fijar los tiempos según el contexto social.',
+            'b': 'Es inconstitucional. Cuando se elige solo a diputados, las campañas no pueden exceder de 60 días, y las precampañas no podrán durar más de las dos terceras partes de las campañas (40 días máximo).',
+            'c': 'Es legal siempre que las precampañas no rebasen el 50% de la duración de las campañas.',
+            'd': 'Es inconstitucional porque todas las campañas federales deben durar 90 días por mandato supremo.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base IV: "La duración de las campañas en el año de elecciones para Presidente de la República, senadores y diputados federales será de noventa días; en el año en que sólo se elijan diputados federales, las campañas durarán sesenta días... Las precampañas no podrán durar más de las dos terceras partes de las respectivas campañas electorales".',
+        'nota_oro': 'La duración de campañas está tasada constitucionalmente: 90 días (Presidencial) y 60 días (Intermedia); las precampañas nunca superan 2/3 de dicho periodo.'
+    },
+    {
+        'id': 10,
+        'tema': 'Integración de las Mesas Directivas de Casilla',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'En una sección electoral rural, ante la falta de ciudadanos insaculados, el Consejo Distrital aprueba que los servidores públicos del municipio que manejan programas sociales integren las mesas directivas de casilla, ya que "saben leer y escribir y conocen a la gente".',
+        'opciones': {
+            'a': 'Es legal por tratarse de una medida excepcional en zonas de alta marginación.',
+            'b': 'Es válido si dichos servidores públicos solicitan licencia sin goce de sueldo el día de la jornada electoral.',
+            'c': 'Es inconstitucional. Las mesas directivas de casilla deben integrarse por ciudadanos facultados insaculados, y la ley no permite excepciones basadas en empleo gubernamental para sustituirlos de oficio.',
+            'd': 'Es inconstitucional, la Constitución prevé que las mesas se integran por ciudadanos insaculados, protegiendo la imparcialidad del órgano receptor.'
+        },
+        'respuesta_correcta': 'd',
+        'fundamentación': 'Art. 41, Base V, Apartado A: "Las mesas directivas de casilla estarán integradas por ciudadanos facultados para ejercer su derecho al sufragio y asegurar la libertad y el secreto del voto...". (Adicionalmente, las leyes reglamentarias prohíben expresamente a servidores de programas sociales, derivado del principio de imparcialidad constitucional).',
+        'nota_oro': 'La ciudadanización de las casillas mediante la insaculación es una garantía constitucional de imparcialidad que no puede ser sustituida discrecionalmente por servidores públicos.'
+    },
+    {
+        'id': 11,
+        'tema': 'Nombramiento de Consejeros Electorales (INE)',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Termina el periodo de 4 Consejeros Electorales del INE. El Senado de la República emite la convocatoria y designa a los nuevos integrantes por mayoría simple.',
+        'opciones': {
+            'a': 'El procedimiento es correcto ya que el Senado tiene la facultad exclusiva de ratificar nombramientos de órganos autónomos.',
+            'b': 'Es inconstitucional. Los Consejeros deben ser elegidos por el voto de las dos terceras partes de los miembros presentes de la Cámara de Diputados, no por el Senado.',
+            'c': 'Es inconstitucional porque los Consejeros son electos mediante insaculación directa por la Suprema Corte de Justicia de la Nación.',
+            'd': 'Es legal si el Presidente de la República envía previamente la terna al Senado.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base V, Apartado A: "El consejero Presidente y los consejeros electorales serán electos por el voto de las dos terceras partes de los miembros presentes de la Cámara de Diputados...".',
+        'nota_oro': 'La elección de Consejeros Electorales del INE es facultad exclusiva de la Cámara de Diputados por mayoría calificada de 2/3.'
+    },
+    {
+        'id': 12,
+        'tema': 'Contralor General del INE',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'El Consejero Presidente del INE designa directamente al titular del Órgano Interno de Control (Contraloría General) del Instituto, para agilizar la revisión del presupuesto anual.',
+        'opciones': {
+            'a': 'Es legal, el Consejero Presidente tiene autonomía de gestión para nombrar a su gabinete ampliado.',
+            'b': 'Es inconstitucional. El titular del órgano interno de control del INE es designado por la Cámara de Diputados con el voto de las dos terceras partes de sus miembros presentes.',
+            'c': 'Es válido si la designación es ratificada por el Consejo General del INE por unanimidad.',
+            'd': 'Es inconstitucional porque debe ser propuesto por la Auditoría Superior de la Federación.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base V, Apartado A: "El titular del órgano interno de control del Instituto será designado por la Cámara de Diputados con el voto de las dos terceras partes de sus miembros presentes...".',
+        'nota_oro': 'El Contralor del INE no es un empleado del Consejo General; es designado externamente por la Cámara de Diputados para garantizar independencia auditora.'
+    },
+    {
+        'id': 13,
+        'tema': 'Asunción de Elecciones Locales (INE)',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'A tres días de la jornada electoral para Gobernador, el OPLE reporta que no tiene capacidad económica para distribuir los paquetes. El Vocal Ejecutivo Local decide asumir unilateralmente y de facto la organización total de la elección local.',
+        'opciones': {
+            'a': 'La acción es constitucional para salvaguardar el derecho al voto en el estado.',
+            'b': 'Es inconstitucional. La asunción de una elección local requiere el voto de una mayoría de cuando menos ocho votos del Consejo General del INE, no es una decisión unilateral de un órgano desconcentrado.',
+            'c': 'Es válido solo si el Gobernador del Estado firma el decreto de solicitud de ayuda extraordinaria.',
+            'd': 'Es inconstitucional, el INE tiene prohibido organizar elecciones locales bajo cualquier circunstancia.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base V, Apartado C: "En los supuestos previstos en los incisos a) y c) anteriores [asunción de elecciones locales], la decisión deberá ser tomada por una mayoría de cuando menos ocho votos del Consejo General".',
+        'nota_oro': 'La figura de "Asunción" de una elección local por parte del INE es un proceso formal que exige una mayoría calificada (8 votos) del Consejo General.'
+    },
+    {
+        'id': 14,
+        'tema': 'Nulidad de Elecciones - Exceso de Gasto',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'En un Distrito, el candidato ganador supera el tope de gastos de campaña por un 3%. El partido en segundo lugar solicita a la Sala Regional la nulidad de la elección por esta causa constitucional.',
+        'opciones': {
+            'a': 'Procede la nulidad porque cualquier rebase del tope, sin importar el porcentaje, vicia de origen la elección.',
+            'b': 'No procede la nulidad constitucional automática por esta causal, ya que la Constitución exige que el rebase del tope de gastos de campaña sea del 5% o más.',
+            'c': 'Procede la nulidad, pero el INE debe primero suspender el registro del partido ganador.',
+            'd': 'La nulidad procede únicamente si el rebase se debió al uso de financiamiento privado ilícito.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base VI: "La ley establecerá el sistema de nulidades de las elecciones federales o locales por violaciones graves, dolosas y determinantes... a) Se exceda el gasto de campaña en un cinco por ciento del monto total autorizado...".',
+        'nota_oro': 'Para que el rebase de tope de gastos de campaña sea causal constitucional de nulidad, debe ser igual o superior al 5% del monto autorizado.'
+    },
+    {
+        'id': 15,
+        'tema': 'Nulidad de Elecciones - Compra de Cobertura Informativa',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un medio de impugnación demuestra con facturas que el candidato a Senador ganador compró cobertura informativa y tiempos en radio y televisión, y la diferencia de votos con el segundo lugar es del 2%.',
+        'opciones': {
+            'a': 'El Tribunal debe anular la elección ya que la violación es determinante al ser la diferencia menor al 5%.',
+            'b': 'El Tribunal multará al candidato con el doble del monto invertido, pero los votos emitidos son intocables.',
+            'c': 'La elección no se anula porque la adquisición fue en medios privados y no públicos.',
+            'd': 'Se sanciona al medio de comunicación con la revocación de la concesión, pero el candidato toma protesta.'
+        },
+        'respuesta_correcta': 'a',
+        'fundamentación': 'Art. 41, Base VI: "Se compre o adquiera cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la ley... Dichas violaciones deberán acreditarse de manera objetiva y material. Se presumirá que las violaciones son determinantes cuando la diferencia entre la votación obtenida entre el primero y el segundo lugar sea menor al cinco por ciento".',
+        'nota_oro': 'La compra de tiempos en radio/TV es causal de nulidad, presumiéndose determinante si la diferencia de votos entre punteros es menor al 5%.'
+    },
+    {
+        'id': 16,
+        'tema': 'Elecciones Extraordinarias por Nulidad',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'El TEPJF declara la nulidad de una elección para Diputado Federal por uso de recursos de procedencia ilícita. El candidato infractor anuncia que volverá a competir en la elección extraordinaria.',
+        'opciones': {
+            'a': 'Es legal porque sus derechos político-electorales están intactos hasta que un juez dicte sentencia penal.',
+            'b': 'Es inconstitucional. En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.',
+            'c': 'Puede participar, pero su partido no recibirá financiamiento público para esa campaña extraordinaria.',
+            'd': 'Solo puede participar si cambia de partido político para la elección extraordinaria.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base VI: "...En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada".',
+        'nota_oro': 'La persona sancionada en un proceso electoral anulado tiene prohibición constitucional expresa para competir en la elección extraordinaria derivada.'
+    },
+    {
+        'id': 17,
+        'tema': 'Cámara de Diputados - Integración',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Un ciudadano se queja en un foro de la Junta Distrital de que hay demasiados diputados de mayoría relativa en México, afirmando que deberían ser solo 200.',
+        'opciones': {
+            'a': 'Tiene razón, la Constitución marca 200 de mayoría relativa y 300 plurinominales.',
+            'b': 'Es incorrecto, la Cámara se integra por 300 diputados electos según el principio de votación mayoritaria relativa y 200 diputados por el principio de representación proporcional.',
+            'c': 'Es incorrecto, la Constitución marca 400 diputados de mayoría y 100 de representación proporcional.',
+            'd': 'Tiene razón, actualmente hay una propuesta vigente que ya redujo la cámara a 200 legisladores totales.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 52: "La Cámara de Diputados estará integrada por 300 diputados electos según el principio de votación mayoritaria relativa... y 200 diputados que serán electos según el principio de representación proporcional...".',
+        'nota_oro': 'La fórmula de integración de la Cámara de Diputados federal es 300 Mayoría Relativa y 200 Representación Proporcional.'
+    },
+    {
+        'id': 18,
+        'tema': 'Requisitos para ser Diputado Federal',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'El Secretario de Seguridad Pública Estatal renuncia a su cargo 60 días antes de la elección para ser candidato a Diputado Federal de Mayoría Relativa en su entidad.',
+        'opciones': {
+            'a': 'Su registro procede, la ley solo exige renunciar 30 días antes para no usar la policía en la elección.',
+            'b': 'Su registro es improcedente. La Constitución exige a los titulares de seguridad pública separarse del cargo definitivamente noventa días antes del día de la elección.',
+            'c': 'Procede únicamente si contiende por el principio de Representación Proporcional.',
+            'd': 'Es improcedente porque los mandos policiales tienen prohibición vitalicia para aspirar a cargos legislativos.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 55, fracción V: "No ser titular de alguno de los organismos a los que esta Constitución otorga autonomía, ni ser Secretario... al menos que se separe definitivamente de sus funciones noventa días antes del día de la elección... Lo mismo se observará respecto de los titulares de los órganos... encargados de la seguridad pública...".',
+        'nota_oro': 'Altos mandos civiles y de seguridad pública deben separarse del cargo de forma definitiva 90 días antes de la jornada electoral para aspirar a una diputación.'
+    },
+    {
+        'id': 19,
+        'tema': 'Reelección Legislativa (Diputados)',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un Diputado Federal que lleva un periodo en el cargo decide reelegirse. Sin embargo, su partido político original se niega a postularlo, por lo que decide renunciar al partido un mes antes del proceso interno y postularse por la coalición contraria.',
+        'opciones': {
+            'a': 'Es legal, el derecho a la reelección es inherente al ciudadano, no al partido político.',
+            'b': 'Es inconstitucional. La postulación sólo podrá ser realizada por el mismo partido o coalición que lo postuló originalmente, salvo que haya renunciado o perdido su militancia antes de la mitad de su mandato.',
+            'c': 'Es legal siempre y cuando la coalición contraria registre el acuerdo ante el Consejo General del INE.',
+            'd': 'Es inconstitucional porque la reelección de diputados federales no está permitida en México.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 59: "Los Senadores podrán ser electos hasta por dos periodos consecutivos y los Diputados al Congreso de la Unión hasta por cuatro periodos... La postulación sólo podrá ser realizada por el mismo partido... salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato".',
+        'nota_oro': 'Para la reelección legislativa sin el mismo partido, el legislador debió renunciar o perder su militancia antes de cumplir la mitad de su periodo original.'
+    },
+    {
+        'id': 20,
+        'tema': 'Representación Proporcional - Sobrerrepresentación',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Al hacer la asignación de diputados plurinominales, el Consejo General del INE determina que el partido "Fuerza Nacional" obtuvo el 40% de la votación nacional emitida. Con sus triunfos de mayoría, alcanzaría un total del 50% de las curules (250 diputados).',
+        'opciones': {
+            'a': 'La asignación es ilegal; ningún partido puede tener un porcentaje de curules que exceda en 8 puntos a su porcentaje de votación nacional, por lo que su límite es 48% de la cámara (240 diputados).',
+            'b': 'La asignación es legal, la sobrerrepresentación es del 10% y el límite constitucional es del 12%.',
+            'c': 'Es ilegal, el partido pierde derecho a la representación proporcional al ganar más de 100 distritos de mayoría.',
+            'd': 'Es legal, pero los diputados que excedan el límite no tendrán derecho a votar en reformas constitucionales.'
+        },
+        'respuesta_correcta': 'a',
+        'fundamentación': 'Art. 54, fracción V: "En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Cámara que exceda en ocho puntos a su porcentaje de votación nacional emitida".',
+        'nota_oro': 'La barrera constitucional máxima de sobrerrepresentación en la Cámara de Diputados federal es del 8% sobre la votación nacional obtenida por el partido.'
+    },
+    {
+        'id': 21,
+        'tema': 'Senado - Integración por Primera Minoría',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En la elección de Senadores por el estado de Jalisco, el Partido Rojo gana con el 45% de los votos. El Partido Azul queda en segundo lugar con el 30%. El Consejo Local del INE entrega tres constancias de mayoría al Partido Rojo y ninguna al Azul.',
+        'opciones': {
+            'a': 'Es correcto, el que gana se lleva todas las curules del estado.',
+            'b': 'Es inconstitucional. Dos senadores se eligen por mayoría relativa (fórmula ganadora) y uno se asigna a la primera minoría (fórmula del partido en segundo lugar).',
+            'c': 'Es incorrecto, el Senado se elige enteramente por representación proporcional en una circunscripción nacional única.',
+            'd': 'Es correcto, la minoría solo obtiene curules si supera el 35% de la votación estatal.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 56: "La Cámara de Senadores se integrará por 128 senadoras y senadores, de los cuales, en cada Estado... dos serán elegidos según el principio de votación mayoritaria relativa y uno será asignado a la primera minoría".',
+        'nota_oro': 'En cada estado se eligen 3 Senadores de mayoría: dos por la fórmula ganadora y uno asignado a la primera minoría (el segundo lugar en votos).'
+    },
+    {
+        'id': 22,
+        'tema': 'Calificación de Elecciones Legislativas',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'La Cámara de Diputados se constituye en Colegio Electoral para declarar la validez de la elección de sus propios miembros y entregar las constancias de asignación proporcional.',
+        'opciones': {
+            'a': 'Es el procedimiento histórico y vigente en la Constitución.',
+            'b': 'Es inconstitucional. El INE declara la validez de las elecciones de diputados y senadores, y el TEPJF resuelve en definitiva; la autocalificación legislativa ya no existe.',
+            'c': 'Es legal únicamente para los 200 diputados plurinominales.',
+            'd': 'Es legal, pero la calificación debe ser avalada por el Ejecutivo Federal.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 60: "El organismo público previsto en el artículo 41 [INE], de acuerdo con lo que disponga la ley, declarará la validez de las elecciones de diputados y senadores en cada uno de los distritos electorales uninominales y en cada una de las entidades federativas... Las resoluciones de las salas del TEPJF son definitivas e inatacables".',
+        'nota_oro': 'La autocalificación electoral (Cámaras como colegio electoral) fue eliminada; el INE declara la validez preliminar y el TEPJF resuelve en definitiva.'
+    },
+    {
+        'id': 23,
+        'tema': 'Declaración de Validez de Elección Presidencial',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Finalizados los cómputos, el Presidente del Consejo General del INE emite el Bando Solemne declarando al ganador de la Presidencia de la República y la validez de la elección.',
+        'opciones': {
+            'a': 'Es legal, el INE es la máxima autoridad administrativa del país.',
+            'b': 'Es inconstitucional. La Sala Superior del TEPJF es la única facultada para realizar el cómputo final, calificar la elección y emitir la declaración de validez de la elección presidencial.',
+            'c': 'Es legal si el Secretario de Gobernación avala la firma del Bando Solemne.',
+            'd': 'Es inconstitucional, esa facultad le corresponde exclusivamente a la Cámara de Senadores.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 99, fracción II: "A la Sala Superior [del TEPJF] le corresponde realizar el cómputo final de la elección de Presidente... y la declaración de validez de la elección y la de Presidente Electo...".',
+        'nota_oro': 'El INE no declara la validez de la elección presidencial; es facultad privativa y exclusiva de la Sala Superior del TEPJF.'
+    },
+    {
+        'id': 24,
+        'tema': 'Nombramiento de Magistrados Electorales Locales',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'El Gobernador de un Estado envía al Congreso Local una terna para nombrar al nuevo Magistrado del Tribunal Electoral del Estado, siendo aprobado por mayoría de los diputados locales.',
+        'opciones': {
+            'a': 'Es legal porque respeta la soberanía de las entidades federativas.',
+            'b': 'Es inconstitucional. Las autoridades jurisdiccionales locales se compondrán de magistrados electos por las dos terceras partes de los miembros presentes de la Cámara de Senadores del Congreso de la Unión.',
+            'c': 'Es válido si el Consejo General del INE aprueba previamente a los perfiles.',
+            'd': 'Es inconstitucional, los magistrados locales deben ser nombrados por la Suprema Corte de Justicia.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 116, fracción IV, inciso c): "Las autoridades jurisdiccionales locales se compondrán de un número impar de magistrados, quienes serán electos por las dos terceras partes de los miembros presentes de la Cámara de Senadores...".',
+        'nota_oro': 'Los Magistrados de los Tribunales Electorales Estatales no son electos localmente; son designados federalmente por el Senado de la República.'
+    },
+    {
+        'id': 25,
+        'tema': 'Derecho de Voto y Vías Electorales',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'El Congreso aprueba una ley que prohíbe votar a quienes tengan multas de tránsito sin pagar, argumentando fomento a la cultura de la legalidad cívica.',
+        'opciones': {
+            'a': 'La ley es constitucional porque las entidades federativas tienen autonomía sobre sus padrones.',
+            'b': 'Es inconstitucional, el voto es un derecho ciudadano protegido por la Constitución (Art. 35) y su suspensión (Art. 38) procede solo por causas penales o resoluciones judiciales, no por deudas civiles/administrativas.',
+            'c': 'Es legal si el cobro se destina a imprimir las boletas electorales.',
+            'd': 'Solo aplica en elecciones municipales.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 35 y Art. 38. El derecho a votar es prerrogativa fundamental (Art. 35 I). Las causales de suspensión de derechos (Art. 38) son taxativas: auto de formal prisión, sentencia ejecutoria penal, prófugo, etc.',
+        'nota_oro': 'El derecho al sufragio activo no puede condicionarse ni suspenderse por infracciones administrativas o multas civiles.'
+    },
+    {
+        'id': 26,
+        'tema': 'Propaganda Gubernamental - Personalización',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un Gobernador difunde un espectacular sobre la construcción de un hospital. El anuncio contiene el logotipo institucional del gobierno, pero en la esquina inferior incluye la frase "Cumpliendo mis promesas - Roberto Gómez" y su fotografía sonriendo.',
+        'opciones': {
+            'a': 'Es legal si el gasto se hizo con recursos privados del Gobernador.',
+            'b': 'Es inconstitucional. La propaganda bajo cualquier modalidad de comunicación social debe tener carácter institucional; en ningún caso incluirá nombres, imágenes, voces o símbolos que impliquen promoción personalizada de cualquier servidor público.',
+            'c': 'Es legal siempre que falten más de 6 meses para la elección local.',
+            'd': 'Es legal porque rendir cuentas a través de espectaculares es una obligación de transparencia.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 134, párrafo octavo: "La propaganda, bajo cualquier modalidad de comunicación social... En ningún caso esta propaganda incluirá nombres, imágenes, voces o símbolos que impliquen promoción personalizada de cualquier servidor público".',
+        'nota_oro': 'El Artículo 134 prohíbe de tajo la promoción personalizada (nombres, imágenes, voces) de servidores públicos en toda propaganda financiada con recursos públicos.'
+    },
+    {
+        'id': 27,
+        'tema': 'Imparcialidad en el Uso de Recursos Públicos',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'El Director de una paraestatal obliga a sus empleados subordinados a asistir en horario laboral a un mitin político del candidato oficial, utilizando vehículos de la dependencia, justificando que "el presupuesto es del pueblo".',
+        'opciones': {
+            'a': 'Viola la ley electoral secundaria, pero no existe disposición constitucional directa al respecto.',
+            'b': 'Es inconstitucional. Los servidores públicos tienen en todo tiempo la obligación de aplicar con imparcialidad los recursos públicos que están bajo su responsabilidad, sin influir en la equidad de la competencia entre partidos.',
+            'c': 'Es legal si los empleados firmaron un formato de asistencia voluntaria.',
+            'd': 'Se justifica bajo el principio del libre desarrollo de la asociación política del sindicato de la paraestatal.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 134, párrafo séptimo: "Los servidores públicos... tienen en todo tiempo la obligación de aplicar con imparcialidad los recursos públicos que están bajo su responsabilidad, sin influir en la equidad de la competencia entre los partidos políticos".',
+        'nota_oro': 'El principio constitucional de imparcialidad en el uso de recursos públicos obliga a todo funcionario a no intervenir materialmente en la equidad electoral.'
+    },
+    {
+        'id': 28,
+        'tema': 'Revocación de Mandato - Vinculatoriedad',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Se realiza la jornada de Revocación de Mandato del Presidente de la República. Participa el 25% de la lista nominal y el 90% vota por revocarle el mandato al Ejecutivo.',
+        'opciones': {
+            'a': 'El Presidente debe renunciar inmediatamente al existir una mayoría abrumadora en su contra.',
+            'b': 'La consulta es nula y carece de efectos vinculantes. Para que el proceso sea válido y vinculatorio, la participación debe ser de al menos el cuarenta por ciento de las personas inscritas en la lista nominal.',
+            'c': 'El resultado pasa al Congreso de la Unión para que emitan el decreto final de destitución.',
+            'd': 'Se debe convocar a una segunda vuelta en un lapso no mayor a 30 días para asegurar mayor afluencia.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 35, fracción IX, apartado 4: "Para que el proceso de revocación de mandato sea válido deberá haber una participación de, por lo menos, el cuarenta por ciento de las personas inscritas en la lista nominal de electores".',
+        'nota_oro': 'El umbral de validez vinculatoria para procesos de Revocación de Mandato y Consulta Popular es taxativamente del 40% de la Lista Nominal.'
+    },
+    {
+        'id': 29,
+        'tema': 'Consulta Popular - Materias Prohibidas',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Un grupo ciudadano recaba firmas (más del 2% del padrón) para solicitar una Consulta Popular sobre la eliminación de los impuestos al consumo (IVA), argumentando protección a la economía popular.',
+        'opciones': {
+            'a': 'El INE debe organizar la consulta porque cumplieron el requisito de firmas del padrón.',
+            'b': 'La consulta es improcedente. La Constitución prohíbe explícitamente someter a consulta popular los ingresos y gastos del Estado, así como el sistema financiero.',
+            'c': 'La Suprema Corte debe modificar la pregunta para que no suene a evasión fiscal y proceder con la consulta.',
+            'd': 'Se turna a la Cámara de Diputados para que la apruebe como iniciativa de ley preferente.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 35, fracción VIII, apartado 3: "No podrán ser objeto de consulta popular... los ingresos y gastos del Estado; la seguridad nacional y la organización, funcionamiento y disciplina de la Fuerza Armada permanente".',
+        'nota_oro': 'Materias fiscales, ingresos/gastos del Estado, seguridad nacional y derechos humanos no pueden ser sometidos a Consulta Popular.'
+    },
+    {
+        'id': 30,
+        'tema': 'Acceso a Radio y TV - Periodo Ordinario',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Fuera de procesos electorales (año no electoral), los partidos políticos exigen que se les otorguen los mismos 48 minutos diarios en radio y televisión que reciben durante campañas.',
+        'opciones': {
+            'a': 'Tienen derecho porque las prerrogativas son permanentes e irrenunciables.',
+            'b': 'Es improcedente. Fuera de los periodos de precampañas y campañas electorales federales, el INE asignará a los partidos políticos solo el 12% del tiempo total del Estado (equivalente a minutos reducidos) para la difusión de sus actividades ordinarias.',
+            'c': 'El tiempo se divide en 50% para el gobierno y 50% para partidos políticos en años no electorales.',
+            'd': 'Es improcedente porque fuera de proceso electoral el tiempo en radio y TV se subasta a privados.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base III, Apartado A, inciso g): "Fuera de los periodos de precampañas y campañas electorales federales, al Instituto Nacional Electoral le será asignado hasta el doce por ciento del tiempo total de que el Estado disponga en radio y televisión...".',
+        'nota_oro': 'El acceso a medios para partidos políticos en periodo ordinario se restringe al 12% del total de tiempos del Estado administrados por el INE.'
+    },
+    {
+        'id': 31,
+        'tema': 'Suspensión del Trámite de Revocación de Mandato',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Durante el cuarto año del periodo presidencial, un partido político intenta recolectar firmas para convocar a Revocación de Mandato, aduciendo pérdida de confianza.',
+        'opciones': {
+            'a': 'La petición procede si obtienen el 3% de firmas de 17 entidades federativas.',
+            'b': 'Es improcedente. La Revocación de Mandato del Presidente solo podrá solicitarse en una sola ocasión y durante los tres meses posteriores a la conclusión del tercer año del periodo constitucional.',
+            'c': 'Procede si cuentan con el apoyo de las dos terceras partes del Congreso de la Unión.',
+            'd': 'El Tribunal Electoral debe avalar si la "pérdida de confianza" está suficientemente motivada para el trámite.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 35, fracción IX, apartado 1: "Podrá solicitarse en una sola ocasión y durante los tres meses posteriores a la conclusión del tercer año del periodo constitucional".',
+        'nota_oro': 'Existe una ventana de temporalidad inamovible (tres meses posteriores al tercer año) para solicitar la Revocación de Mandato.'
+    },
+    {
+        'id': 32,
+        'tema': 'Inaplicación de Leyes Electorales (Control de Constitucionalidad)',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Una Junta Local del INE aplica una ley electoral estatal para resolver una controversia local. El partido afectado acude al Tribunal Electoral, argumentando que esa ley local contradice la Constitución.',
+        'opciones': {
+            'a': 'El TEPJF debe desechar el asunto porque el único órgano para invalidar leyes es la SCJN mediante Acción de Inconstitucionalidad.',
+            'b': 'Las Salas del Tribunal Electoral pueden resolver la no aplicación de leyes electorales que contraríen la Constitución, con efectos aplicables solo al caso concreto, dando vista a la SCJN.',
+            'c': 'El INE tiene la facultad de derogar oficiosamente las leyes locales inconstitucionales.',
+            'd': 'El TEPJF puede expulsar la ley del ordenamiento jurídico publicándolo en el DOF.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 99, párrafo sexto: "Sin perjuicio de lo dispuesto por el artículo 105 [Acción de Inconstitucionalidad], las salas del Tribunal Electoral podrán resolver la no aplicación de leyes sobre la materia electoral contrarias a la presente Constitución. Las resoluciones que se dicten en el ejercicio de esta facultad se limitarán al caso concreto de que se trate...".',
+        'nota_oro': 'El TEPJF ejerce control de constitucionalidad electoral mediante la "inaplicación al caso concreto", sin declarar la invalidez general de la norma.'
+    },
+    {
+        'id': 33,
+        'tema': 'Remoción de Consejeros de OPLEs',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'El Congreso de un Estado, por mayoría calificada, decide destituir a la Consejera Presidenta del Organismo Público Local Electoral (OPLE) por considerar que actuó con parcialidad en la elección de Gobernador.',
+        'opciones': {
+            'a': 'La remoción es legal porque el OPLE pertenece al gobierno estatal y el Congreso tiene la facultad de juicio político.',
+            'b': 'Es inconstitucional. Los consejeros de los OPLEs solo pueden ser removidos por el Consejo General del INE, mediante causa grave establecida en la ley.',
+            'c': 'La remoción procede, pero la Consejera puede solicitar un amparo a la justicia federal.',
+            'd': 'El Congreso local debe solicitar la remoción al Tribunal Superior de Justicia del Estado.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 116, fracción IV, inciso c), párrafo tercero: "Los consejeros electorales estatales y de la Ciudad de México... sólo podrán ser removidos por el Consejo General del Instituto Nacional Electoral, por las causas graves que establezca la ley".',
+        'nota_oro': 'La designación y remoción de los consejeros electorales locales (OPLEs) es potestad exclusiva del Consejo General del INE.'
+    },
+    {
+        'id': 34,
+        'tema': 'Cómputos Distritales de Presidente (Plazos)',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un partido político impugna ante la Suprema Corte de Justicia que las elecciones de 2024 son nulas porque los resultados presidenciales no se publicaron el mismo domingo de la jornada electoral a la medianoche.',
+        'opciones': {
+            'a': 'Tiene razón, la ausencia de resultados definitivos el domingo viola el principio de certeza.',
+            'b': 'Es incorrecto, el conteo preliminar rápido es definitivo y la corte debe validarlo en 24 horas.',
+            'c': 'Es infundado. La Constitución otorga las atribuciones de conteo formal en los plazos de ley (miércoles siguiente) y los resultados no pueden calificarse o anularse por amparos ante la SCJN de manera directa en primera instancia.',
+            'd': 'Tiene razón, pero debe impugnar mediante controversia constitucional.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Art. 60 y Art. 99 (Contexto procedimental). Art 99 Fracc II: El TEPJF hace el cómputo final de la elección presidencial basándose en los cómputos distritales. Las acciones electorales no proceden vía amparo en materia sustantiva.',
+        'nota_oro': 'Los resultados oficiales nacen de los cómputos distritales y su resolución definitiva compete a las Salas del TEPJF, no a juzgados de amparo ni resultados la misma noche.'
+    },
+    {
+        'id': 35,
+        'tema': 'Pérdida de Registro por Nulidad Constitucional',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Un partido político es declarado responsable por el TEPJF de haber adquirido tiempos en televisión sistemáticamente. Además de anularse la elección, se propone cancelar su registro nacional.',
+        'opciones': {
+            'a': 'La cancelación del registro por compra de TV es automática por mandato constitucional.',
+            'b': 'El registro nacional no puede cancelarse por conductas atípicas en una sola elección.',
+            'c': 'La cancelación del registro es procedente si la conducta fue grave, sistemática y de gran escala, conforme a las leyes reglamentarias derivadas del mandato constitucional.',
+            'd': 'La cancelación solo aplica si el partido lavó dinero.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Art. 41, Base VI (párrafo final): "La ley establecerá un sistema de nulidades... [y] las sanciones correspondientes por la comisión de conductas que la ley clasifique como graves... En estos casos, la ley establecerá la cancelación del registro como partido político".',
+        'nota_oro': 'La Constitución faculta a la legislación secundaria a establecer la cancelación del registro de un partido político que cometa de forma grave y sistemática violaciones constitucionales.'
+    },
+    {
+        'id': 36,
+        'tema': 'Financiamiento Público - Partidos de Nueva Creación',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un partido político recién registrado exige recibir el mismo monto de financiamiento público para campaña que el partido que obtuvo el 40% de la votación en la elección pasada, argumentando el principio de equidad.',
+        'opciones': {
+            'a': 'El INE debe concederlo porque la equidad implica igualdad absoluta de recursos para todos los contendientes.',
+            'b': 'Es improcedente. La Constitución establece que el financiamiento se distribuye 30% igualitario y 70% según el porcentaje de votos de la elección anterior. Los nuevos partidos solo reciben una parte de la bolsa del 30%.',
+            'c': 'El partido recibe un bono de inicio de operaciones equivalente al 5% del padrón electoral.',
+            'd': 'El partido nuevo no recibe financiamiento público hasta su segunda elección.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base II, inciso a): "El treinta por ciento de la cantidad que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos en forma igualitaria y el setenta por ciento restante de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputados inmediata anterior".',
+        'nota_oro': 'El financiamiento ordinario (y de campañas derivadas) se distribuye 30% de manera igualitaria y 70% proporcional a la fuerza electoral previa; los nuevos participan solo en el 30%.'
+    },
+    {
+        'id': 37,
+        'tema': 'Derecho de Asociación y Extranjeros',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un ciudadano español, residente permanente en México por más de 10 años, acude al INE para afiliarse a un partido político nacional.',
+        'opciones': {
+            'a': 'Puede afiliarse si el Instituto Nacional de Migración expide un certificado de arraigo.',
+            'b': 'Su afiliación es válida porque la Constitución otorga derechos humanos a todos los que pisan el territorio nacional.',
+            'c': 'La afiliación debe ser rechazada. La Constitución prohíbe la intervención de extranjeros en los asuntos políticos del país de manera absoluta.',
+            'd': 'Puede afiliarse pero no tiene derecho a postularse a cargos de elección popular.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Art. 33 (relacionado con el 41 Base I): "Los extranjeros no podrán de ninguna manera inmiscuirse en los asuntos políticos del país". Art. 41 Base I: "Sólo los ciudadanos podrán formar partidos políticos y afiliarse libre e individualmente a ellos...".',
+        'nota_oro': 'Los derechos políticos de asociación, afiliación partidista y votación son exclusivos e irrenunciables de los ciudadanos mexicanos; prohibición estricta a extranjeros.'
+    },
+    {
+        'id': 38,
+        'tema': 'Jurisdicción Indígena en Materia Electoral',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En una comunidad regida por Sistemas Normativos Internos (usos y costumbres), la asamblea comunitaria impide votar a las mujeres en la elección de su alcalde. Argumentan que la Constitución ampara su autonomía y libre determinación.',
+        'opciones': {
+            'a': 'La asamblea tiene razón absoluta al operar bajo la protección del Artículo 2 constitucional.',
+            'b': 'El TEPJF debe anular la elección. La Constitución condiciona la libre determinación indígena al respeto irrestricto de las garantías constitucionales, los derechos humanos y, de manera relevante, la participación de las mujeres en condiciones de igualdad.',
+            'c': 'El INE debe enviar casillas federales custodiadas por el Ejército para que voten las mujeres.',
+            'd': 'La votación se valida pero se descuenta un porcentaje al financiamiento del municipio.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 2, Apartado A, fracción III: "...garantizando que las mujeres y los hombres indígenas disfrutarán y ejercerán su derecho de votar y ser votados en condiciones de igualdad; así como a acceder y desempeñar los cargos públicos y de elección popular...".',
+        'nota_oro': 'La autonomía de los pueblos indígenas tiene como límite constitucional insalvable el respeto a los derechos humanos y la igualdad política y electoral de las mujeres.'
+    },
+    {
+        'id': 39,
+        'tema': 'Difusión de Encuestas Electorales',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'El día de la jornada electoral, a las 14:00 horas, una casa encuestadora nacional publica en sus redes sociales los resultados de una "encuesta de salida" declarando ganador a un candidato presidencial.',
+        'opciones': {
+            'a': 'Es legal porque las redes sociales no están reguladas en la Constitución, solo la radio y la TV.',
+            'b': 'Es inconstitucional. Durante los tres días previos a la elección y hasta el cierre oficial de las casillas, queda estrictamente prohibida la publicación o difusión de encuestas o sondeos de opinión.',
+            'c': 'Es válido si la encuestadora está registrada ante la Secretaría de Gobernación.',
+            'd': 'Solo se permiten encuestas de salida en elecciones intermedias.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 213 (Ley reglamentaria LGIPE derivado de principios constitucionales Art 41 Base V apartados de certeza). *Aplicando estrictamente el CPEUM, la reserva legal obliga al silencio*. (Nota: La veda de encuestas es mandato derivado de los principios rectores de certeza e imparcialidad del Art 41).',
+        'nota_oro': 'La publicidad de encuestas y sondeos electorales está prohibida durante la veda y hasta el cierre de las casillas por mandato del principio de equidad y certeza.'
+    },
+    {
+        'id': 40,
+        'tema': 'Independencia del Tribunal Electoral',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'El Consejo de la Judicatura Federal, dependiente de la SCJN, emite un acuerdo modificando el número de salas regionales del TEPJF por cuestiones de "austeridad republicana".',
+        'opciones': {
+            'a': 'El acuerdo es válido porque el TEPJF pertenece al Poder Judicial de la Federación y el CJF lo administra.',
+            'b': 'Es inconstitucional. El Tribunal Electoral es la máxima autoridad en la materia y su estructura de Salas (una Superior y cinco Regionales) está determinada en la Constitución; no puede ser modificada por el CJF.',
+            'c': 'El acuerdo es válido pero debe ser avalado por el Presidente de la República.',
+            'd': 'Es inconstitucional, esa modificación solo la puede hacer el Consejo General del INE.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 99: "El Tribunal Electoral será, con excepción de lo dispuesto en la fracción II del artículo 105 de esta Constitución, la máxima autoridad jurisdiccional en la materia y órgano especializado del Poder Judicial de la Federación... funcionará en una Sala Superior así como en Salas Regionales...".',
+        'nota_oro': 'La estructura orgánica fundamental del Tribunal Electoral (Sala Superior y Regionales) está tasada en la Constitución, no en la administración ordinaria del CJF.'
+    },
+    {
+        'id': 41,
+        'tema': 'Fines Constitucionales de los Partidos',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un partido político establece en su declaración de principios que su objetivo principal es administrar centros comerciales y usar los dividendos para regalar despensas.',
+        'opciones': {
+            'a': 'Es legal porque los partidos tienen libertad de autodeterminación estatutaria.',
+            'b': 'Es inconstitucional. El fin constitucional de los partidos es promover la participación del pueblo en la vida democrática y hacer posible el acceso de éstos al ejercicio del poder público.',
+            'c': 'Es legal solo si los centros comerciales operan fuera del proceso electoral.',
+            'd': 'Es improcedente porque los partidos solo pueden administrar bancos de sangre.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base I: "Los partidos políticos tienen como fin promover la participación del pueblo en la vida democrática, fomentar el principio de paridad de género... y como organizaciones de ciudadanos, hacer posible el acceso de éstos al ejercicio del poder público...".',
+        'nota_oro': 'Los partidos políticos son entidades de interés público con fines tasados constitucionalmente enfocados en la representación y acceso al poder democrático, no en actividades lucrativas.'
+    },
+    {
+        'id': 42,
+        'tema': 'Consejeros del Poder Legislativo ante el INE',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Durante una sesión del Consejo General del INE, un Consejero del Poder Legislativo (Diputado de un partido) emite su voto en contra de una multa hacia su coalición.',
+        'opciones': {
+            'a': 'Su voto es válido porque representa a la soberanía popular legislativa.',
+            'b': 'El voto es nulo. Los Consejeros del Poder Legislativo en el Consejo General del INE asisten con voz pero sin voto.',
+            'c': 'Su voto es válido si está respaldado por el líder de su fracción parlamentaria.',
+            'd': 'Los legisladores no pueden formar parte del Consejo General bajo ninguna figura.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base V, Apartado A: "El Consejo General se integrará por un consejero Presidente, diez consejeros electorales, consejeros del Poder Legislativo, los representantes de los partidos políticos y un Secretario Ejecutivo... La ley determinará las reglas para la organización... los consejeros del Poder Legislativo y representantes partidistas tendrán voz, pero no voto".',
+        'nota_oro': 'La integración del Consejo General incluye representaciones legislativas y partidistas que gozan de voz en el debate, pero tienen prohibición absoluta de voto.'
+    },
+    {
+        'id': 43,
+        'tema': 'Requisitos de Elegibilidad - Ministros de Culto',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un sacerdote católico en activo se postula para candidato a Presidente Municipal en su localidad, asegurando que su liderazgo espiritual garantizará una elección pacífica.',
+        'opciones': {
+            'a': 'La postulación es válida por la libertad de culto consagrada en el Artículo 24.',
+            'b': 'Es inconstitucional. Para ser votado, la Constitución exige no ser ministro de algún culto religioso; salvo que se separen de manera formal, material y definitiva en la forma y tiempo que establezca la ley.',
+            'c': 'Puede postularse pero el OPLE le descontará el tiempo en púlpito de sus topes de precampaña.',
+            'd': 'Es legal siempre que su iglesia esté registrada ante la Dirección General de Asuntos Religiosos.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 130, inciso d) y correlativos: "Los ministros de cultos no podrán desempeñar cargos públicos. Como ciudadanos tendrán derecho a votar, pero no a ser votados. Quienes hubieren dejado de ser ministros de cultos con la anticipación y en la forma que establezca la ley, podrán ser votados".',
+        'nota_oro': 'El estado laico impone la prohibición constitucional de votar pasivamente (ser votado) a los ministros de culto religioso en activo.'
+    },
+    {
+        'id': 44,
+        'tema': 'Asignación de Senadores - Representación Proporcional',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un partido argumenta que la asignación de los 32 Senadores de representación proporcional (Lista Nacional) debe dividirse por circunscripciones igual que los diputados.',
+        'opciones': {
+            'a': 'Tiene razón, deben crearse 5 circunscripciones para el Senado.',
+            'b': 'Es incorrecto. Los treinta y dos senadores restantes serán elegidos según el principio de representación proporcional, mediante el sistema de listas votadas en una sola circunscripción plurinominal nacional.',
+            'c': 'Los senadores plurinominales son designados directamente por el Presidente de la República.',
+            'd': 'Se asignan a los perdedores con los mejores segundos lugares (repechaje).'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 56: "Los treinta y dos senadores restantes serán elegidos según el principio de representación proporcional, mediante el sistema de listas votadas en una sola circunscripción plurinominal nacional...".',
+        'nota_oro': 'La Lista Nacional plurinominal para el Senado se vota en una circunscripción única que abarca todo el país.'
+    },
+    {
+        'id': 45,
+        'tema': 'Jornada Electoral Federal',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'El Congreso aprueba que las próximas elecciones federales de diputados se realicen en el mes de octubre para que no coincidan con la temporada de lluvias.',
+        'opciones': {
+            'a': 'La reforma es válida al estar dentro de la competencia organizativa del Congreso.',
+            'b': 'Es inconstitucional. Las elecciones federales y locales deberán celebrarse el primer domingo de junio del año que corresponda.',
+            'c': 'Es legal si el TEPJF avala la urgencia climática.',
+            'd': 'La jornada electoral se celebra históricamente el primer domingo de julio y no se puede mover a octubre.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 116, fracción IV, inciso a) [y correlativos en Transitorios]: "...la jornada comicial tenga lugar el primer domingo de junio del año que corresponda...".',
+        'nota_oro': 'La homologación de calendarios electorales fijó constitucionalmente la jornada comicial concurrente el primer domingo de junio del año respectivo.'
+    },
+    {
+        'id': 46,
+        'tema': 'Impugnación Constitucional de Leyes Electorales',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un partido político busca invalidar de manera general una reforma a la Ley General de Partidos Políticos aprobada por el Congreso, interponiendo un amparo directo ante un Juez de Distrito a los 60 días de publicada.',
+        'opciones': {
+            'a': 'El amparo es la vía idónea para proteger derechos políticos colectivos.',
+            'b': 'Es improcedente. La única vía para impugnar la inconstitucionalidad de leyes electorales de forma general es la Acción de Inconstitucionalidad ante la Suprema Corte, y debe presentarse dentro de los treinta días naturales siguientes a la fecha de publicación.',
+            'c': 'El partido debe acudir ante el Consejo General del INE.',
+            'd': 'El TEPJF debe resolverlo emitiendo una jurisprudencia derogatoria.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 105, fracción II: "De las acciones de inconstitucionalidad... Las acciones de inconstitucionalidad podrán ejercitarse, dentro de los treinta días naturales siguientes a la fecha de publicación de la norma...". (El inciso f del mismo párrafo faculta a los partidos políticos).',
+        'nota_oro': 'La Acción de Inconstitucionalidad ante la SCJN (promovida en 30 días) es la única herramienta de control abstracto general contra leyes electorales.'
+    },
+    {
+        'id': 47,
+        'tema': 'Veda de Modificaciones a la Ley Electoral',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Faltando 45 días para el inicio del proceso electoral federal, la Cámara de Diputados aprueba y publica una reforma drástica al sistema de cómputos distritales.',
+        'opciones': {
+            'a': 'La reforma es válida y aplicará inmediatamente al proceso electoral que está por iniciar.',
+            'b': 'Es inconstitucional. Las leyes electorales federales y locales deberán promulgarse y publicarse por lo menos noventa días antes de que inicie el proceso electoral en que vayan a aplicarse.',
+            'c': 'Es legal si la reforma se aprueba por unanimidad de todas las fuerzas políticas.',
+            'd': 'Aplicará al proceso solo si el Consejo General del INE la ratifica.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 105, fracción II (penúltimo párrafo): "Las leyes electorales federal y locales deberán promulgarse y publicarse por lo menos noventa días antes de que inicie el proceso electoral en que vayan a aplicarse, y durante el mismo no podrá haber modificaciones legales fundamentales".',
+        'nota_oro': 'Para garantizar la certeza del proceso, existe una veda legislativa que prohíbe promulgar modificaciones electorales fundamentales dentro de los 90 días previos al inicio del proceso.'
+    },
+    {
+        'id': 48,
+        'tema': 'Uso Exclusivo de la Fuerza Pública en Casilla',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un partido político estatal crea un "ejército de defensa del voto", integrado por civiles uniformados que rodean las casillas durante la jornada electoral en actitud intimidante, aduciendo coadyuvancia con el INE.',
+        'opciones': {
+            'a': 'Están protegidos por la libertad de reunión pacífica.',
+            'b': 'La acción atenta contra el orden constitucional. La seguridad durante el proceso comicial y la salvaguarda de las casillas corresponde en exclusiva a la autoridad electoral apoyada por la fuerza pública legal.',
+            'c': 'Es válido siempre y cuando no porten armas de fuego.',
+            'd': 'Es legal si el OPLE emitió un gafete de "observadores especiales" a la agrupación.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41 y Art. 21. El monopolio del uso de la fuerza y la seguridad pública corresponde al Estado (Art. 21). El INE es el garante de la instalación y desarrollo de la jornada electoral (Art. 41). La intimidación paramilitar anula la libertad del sufragio.',
+        'nota_oro': 'La salvaguarda del sufragio libre excluye la formación de grupos parapoliciales partidistas; la seguridad comicial es potestad exclusiva del Estado y la autoridad electoral.'
+    },
+    {
+        'id': 49,
+        'tema': 'Paridad en Designaciones Públicas',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'El Congreso expide una ley secundaria para la integración de la Suprema Corte y Órganos Autónomos sin establecer mecanismos de alternancia de género.',
+        'opciones': {
+            'a': 'La paridad es optativa en órganos técnicos, siendo obligatoria solo en el Poder Legislativo.',
+            'b': 'Es inconstitucional. La ley determinará las formas y modalidades que correspondan, para observar el principio de paridad de género en los nombramientos de las personas titulares de las secretarías de despacho, en la integración de los organismos autónomos, etc.',
+            'c': 'Es legal si lo deciden por votación económica.',
+            'd': 'La paridad solo obliga al titular del Ejecutivo, no a los demás poderes.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 41, Base I: "...para observar el principio de paridad de género en los nombramientos de las personas titulares de las secretarías de despacho del Poder Ejecutivo Federal y sus equivalentes en las entidades federativas... y en la integración de los organismos autónomos".',
+        'nota_oro': 'El principio de "Paridad en Todo" obliga constitucionalmente la integración equitativa de todos los poderes públicos y organismos constitucionales autónomos.'
+    },
+    {
+        'id': 50,
+        'tema': 'Independencia de las Resoluciones Electorales',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un Tribunal Colegiado de Circuito emite un amparo en revisión ordenando al TEPJF cambiar el sentido de una sentencia en materia de nulidad de casillas.',
+        'opciones': {
+            'a': 'El TEPJF debe acatar porque los Tribunales Colegiados son jerárquicamente superiores en materia de amparo.',
+            'b': 'Es improcedente y sin efectos. Las resoluciones del Tribunal Electoral del Poder Judicial de la Federación son definitivas e inatacables en materia jurisdiccional electoral, no admitiendo recurso judicial alguno.',
+            'c': 'El Tribunal Electoral acatará la resolución si esta fue avalada por el CJF.',
+            'd': 'El TEPJF someterá la resolución de amparo a una consulta del Consejo General del INE.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Art. 99, párrafo primero y cuarto: "El Tribunal Electoral será... la máxima autoridad jurisdiccional en la materia... Al Tribunal Electoral le corresponde resolver en forma definitiva e inatacable...".',
+        'nota_oro': 'Las resoluciones jurisdiccionales del TEPJF gozan del principio de definitividad absoluta; son jurídicamente inatacables por otras vías (incluyendo el amparo ordinario).'
+    }
+]

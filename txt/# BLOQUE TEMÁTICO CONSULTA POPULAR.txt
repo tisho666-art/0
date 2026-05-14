@@ -1,0 +1,153 @@
+# BLOQUE TEMÁTICO: CONSULTA POPULAR Y DEMOCRACIA DIRECTA (CUADERNO DE DIVULGACIÓN 15)
+TEMA_CONSULTA_POPULAR = [
+    {
+        'id': 1,
+        'tema': 'Naturaleza de los Mecanismos de Participación',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Durante un curso de educación cívica impartido por la Vocalía de Capacitación, un ciudadano argumenta que al implementar el referéndum a nivel constitucional, el Estado adopta un modelo de "Democracia Directa" pura, sustituyendo la esencia del Congreso.',
+        'opciones': {
+            'a': 'El ciudadano tiene razón; la introducción de consultas populares elimina de facto la naturaleza representativa del Estado moderno.',
+            'b': 'El ciudadano se equivoca; la teoría política clasifica estos mecanismos como instrumentos de "democracia semidirecta" al operar y complementar a un sistema predominantemente representativo.',
+            'c': 'El ciudadano se equivoca; el referéndum es un mecanismo de democracia indirecta que recae de manera exclusiva en las dirigencias de los partidos políticos.',
+            'd': 'El ciudadano tiene razón parcialmente, pero el modelo de democracia directa pura solo se activa si la participación ciudadana supera el 40% del padrón electoral.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Jean-François Prud\'homme retoma a Maurice Duverger argumentando que el referéndum, la iniciativa popular y la revocación son más bien instrumentos de la "democracia semidirecta", dado que operan dentro de sistemas predominantemente representativos.',
+        'nota_oro': 'Los mecanismos de participación ciudadana modernos no sustituyen la representación institucional, sino que configuran un modelo "semidirecto" complementario.'
+    },
+    {
+        'id': 2,
+        'tema': 'Distinción Conceptual: Plebiscito vs. Referéndum',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un OPLE recibe dos solicitudes ciudadanas simultáneas: la primera exige someter a votación la aprobación de una nueva Ley de Aguas local emanada del Congreso; la segunda exige votar para decidir si un municipio limítrofe debe anexarse a su territorio por una cuestión de identidad y soberanía histórica.',
+        'opciones': {
+            'a': 'Ambas son jurídicamente Iniciativas Populares, puesto que el elemento fundacional es la recolección previa de firmas ciudadanas.',
+            'b': 'La primera figura es un Plebiscito porque involucra legislación ordinaria, y la segunda es un Referéndum porque aborda divisiones territoriales.',
+            'c': 'La primera corresponde a un Referéndum (somete un acto de gobierno/ley a aprobación) y la segunda a un Plebiscito (decide sobre una propuesta que concierne intrínsecamente a la soberanía).',
+            'd': 'Ambas se tipifican exclusivamente como Consultas Populares Vinculantes, ya que la ciencia política moderna eliminó la distinción teórica entre ambas figuras.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'El texto expone la distinción teórica: el referéndum consiste en la "acción de someter algún acto importante de gobierno a la aprobación pública" (frecuentemente textos normativos), mientras que el plebiscito "sirve para que los ciudadanos decidan entre aceptar o rechazar una propuesta que concierne a la soberanía".',
+        'nota_oro': 'Teóricamente, el referéndum se asocia a la ratificación de textos normativos o actos de gobierno, mientras el plebiscito aborda cuestiones existenciales de soberanía o adhesión excepcional.'
+    },
+    {
+        'id': 3,
+        'tema': 'Revocación de Mandato',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'A la mitad del periodo constitucional de un gobernante, una coalición de ciudadanos acude ante la autoridad electoral con el umbral de firmas requerido para someter a votación ciudadana la continuidad o destitución del funcionario, argumentando pérdida de confianza e ineficacia administrativa.',
+        'opciones': {
+            'a': 'Están ejerciendo un Referéndum Abrogatorio contra el nombramiento expedido por el Instituto Electoral.',
+            'b': 'Están ejerciendo una Iniciativa Popular focalizada para modificar transitoriamente el periodo constitucional del cargo en disputa.',
+            'c': 'Están ejerciendo una Revocación de Mandato, mecanismo conceptualizado como una variante invertida de la elección representativa para la remoción anticipada.',
+            'd': 'Están ejerciendo un Plebiscito Sancionador, figura diseñada en exclusiva para sancionar penalmente a los titulares del poder ejecutivo.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'El Cuaderno de Divulgación define la revocación de mandato como una variante invertida de la elección de representantes: a partir de una petición popular, se somete a la aprobación de los votantes la permanencia en su cargo o la remoción de un representante electo antes del plazo determinado por la ley.',
+        'nota_oro': 'La revocación de mandato es el único instrumento de la democracia semidirecta estructurado teóricamente como una elección invertida orientada a la destitución.'
+    },
+    {
+        'id': 4,
+        'tema': 'Riesgos Estructurales de la Democracia Directa Pura',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En un debate organizado por el INE sobre gobernanza local, un panelista crítico de la democracia directa pura advierte sobre los peligros sistémicos de tomar las decisiones presupuestales de una macrópolis votando semanalmente a mano alzada en las plazas públicas, sin intermediación de los cabildos.',
+        'opciones': {
+            'a': 'El panelista señala que la debilidad teórica principal es el elevado costo logístico de organizar e instalar asambleas territoriales de forma cotidiana.',
+            'b': 'El panelista advierte el riesgo inminente del asambleísmo: el peligro de que las decisiones respondan a la pasión, al espontaneísmo y carezcan de límites institucionales frente al poder de la mayoría.',
+            'c': 'El argumento del panelista es erróneo; la teoría política establece que la democracia directa pura es el único modelo que blinda y garantiza la protección de las minorías.',
+            'd': 'El riesgo principal advertido por la ciencia política es la infiltración inevitable de los partidos políticos en la logística de las asambleas vecinales.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'El autor advierte de los límites históricos de este modelo: "En el primer caso, además, siempre existe el peligro de que las decisiones respondan a las pasiones y al espontaneísmo de los asambleístas. En ambos casos, no existen límites al poder de la mayoría".',
+        'nota_oro': 'El déficit clásico de la asamblea directa radica en la vulnerabilidad ante el espontaneísmo pasional y la potencial "tiranía de la mayoría" sin filtros institucionales.'
+    },
+    {
+        'id': 5,
+        'tema': 'El Pensamiento Filosófico de Rousseau y la Soberanía',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Durante una controversia sobre la legitimidad del Poder Legislativo, un ciudadano impugna conceptualmente la figura de los diputados argumentando que la voluntad general ciudadana jamás puede ser transferida válidamente a una tercera persona.',
+        'opciones': {
+            'a': 'El ciudadano fundamenta su agravio en la teoría de Montesquieu sobre la división estricta y delegada de los poderes de la Unión.',
+            'b': 'El ciudadano apela al pensamiento de Jean-Jacques Rousseau, para quien la soberanía del pueblo no puede ser alienada, dado que el acto de delegación niega la esencia misma de dicha soberanía.',
+            'c': 'El ciudadano fundamenta su postura en el modelo del Senado de la República Romana, donde la representación carecía de peso jurídico frente a los plebeyos.',
+            'd': 'El ciudadano tergiversa el principio de representación proporcional, el cual exige constitucionalmente cuotas de participación directa.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'El texto de Prud\'homme explica el purismo de la soberanía en Rousseau: "Para él, la soberanía del pueblo –que es la base del contrato social– no puede ser alienada, dado que el acto de delegación niega la esencia misma de la soberanía. El soberano no puede ser representado sino por sí mismo".',
+        'nota_oro': 'La concepción rousseauniana sostiene la inalienabilidad absoluta de la soberanía, deslegitimando filosóficamente cualquier forma de representación política delegada.'
+    },
+    {
+        'id': 6,
+        'tema': 'Virtudes Deliberativas de la Democracia Representativa',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Frente a un movimiento social que exige disolver el Congreso para gobernar exclusivamente mediante aplicaciones digitales de votación ciudadana diaria, el órgano electoral publica un ensayo recordando el fundamento teórico que justifica la persistencia de la representación política moderna.',
+        'opciones': {
+            'a': 'La representación se justifica operativamente para evitar el colapso financiero que implicaría el escrutinio tecnológico diario.',
+            'b': 'A diferencia del asambleísmo directo, la representación permite una política positiva que evita la polarización radical; fungiendo como filtro donde las minorías tienen voz y sus derechos están protegidos frente a mayorías absolutas.',
+            'c': 'La representación es un candado histórico diseñado para que los legisladores adquieran fuero y blinden al Estado contra demandas ciudadanas civiles.',
+            'd': 'El ensayo argumenta que la población moderna carece del nivel educativo necesario para comprender los textos legales, requiriendo tutores legislativos obligatorios.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Frente a la democracia directa, el autor señala: "En contraste, se aprecian las virtudes de la democracia representativa. A diferencia de la democracia directa, la representación permite una política positiva que evita la polarización en la sociedad. Así, las minorías tienen voz y sus derechos están mejor protegidos".',
+        'nota_oro': 'La representación política ejerce como un tamiz deliberativo que modera la polarización, salvaguardando institucionalmente la pluralidad y los derechos de las minorías.'
+    },
+    {
+        'id': 7,
+        'tema': 'Mecanismos Proactivos: La Iniciativa Popular',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Mediante una red de alcance nacional, una organización no gubernamental logra recolectar el porcentaje legal de firmas requerido para someter de manera formal y obligatoria un proyecto de Reforma Ecológica Integral a la agenda de discusión del Congreso Federal.',
+        'opciones': {
+            'a': 'La acción se tipifica como un Referéndum Consultivo Vinculante, ya que obliga a los legisladores a votar el proyecto en el pleno.',
+            'b': 'La acción se clasifica como un Plebiscito Legislativo de base ciudadana, al emanar directamente de la voluntad soberana ecologista.',
+            'c': 'Se trata del ejercicio de una Iniciativa Popular, el mecanismo semidirecto que faculta a la ciudadanía para proponer proyectos de ley y forzar su entrada al cauce parlamentario.',
+            'd': 'Es el ejercicio de la Revocación Normativa, un instrumento diseñado específicamente para paralizar estatutos vigentes que carezcan de respaldo social.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'La iniciativa popular se enmarca teóricamente como el derecho que se confiere a los ciudadanos para hacer propuestas de ley o someter un proyecto legislativo estructurado a consideración de las asambleas representativas.',
+        'nota_oro': 'La iniciativa popular es el motor proactivo de la democracia semidirecta; empodera al ciudadano para irrumpir y fijar temas en la agenda legislativa oficial.'
+    },
+    {
+        'id': 8,
+        'tema': 'Funcionalidad de los Instrumentos Semidirectos frente a la Parálisis',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Un Congreso caracterizado por su alta fragmentación partidista sufre un prolongado "impasse" (parálisis) legislativo, siendo incapaz de lograr mayorías para una reforma estructural. Para destrabar el proceso, se propone someter el núcleo de la reforma a una consulta popular abierta.',
+        'opciones': {
+            'a': 'La propuesta es una usurpación anticonstitucional, ya que la ciencia política determina que las mayorías parlamentarias son insustituibles bajo cualquier circunstancia.',
+            'b': 'Teóricamente, las consultas populares cumplen la función de ofrecer salidas eficientes a impasses legislativos, flexibilizando la rigidez de la disciplina partidista para lograr decisiones legitimadas por la opinión pública.',
+            'c': 'La propuesta tiene un carácter puramente demoscópico (simbólico), dado que los instrumentos semidirectos no generan obligatoriedad sobre decisiones estructurales paralizadas.',
+            'd': 'Es un mecanismo exclusivo del Poder Ejecutivo para ejercer presión coercitiva sobre el Poder Judicial y forzar sentencias favorables al oficialismo.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Prud\'homme destaca el valor utilitario contemporáneo de estos instrumentos: "Permiten flexibilizar la rigidez de la disciplina partidaria. En muchas ocasiones ofrecen salidas eficientes a impasses legislativos. Constituyen instrumentos políticamente neutros, que producen resultados apoyados en la opinión pública".',
+        'nota_oro': 'Más allá de su esencia participativa, las consultas actúan como válvulas de escape institucionales capaces de disolver nudos de polarización y parálisis en los sistemas representativos.'
+    },
+    {
+        'id': 9,
+        'tema': 'Orígenes Históricos de la Democracia Directa',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Durante la edición del material didáctico para Capacitadores Asistentes Electorales (CAE), se debe precisar el antecedente histórico más puro donde los ciudadanos (considerados libres y homogéneos) tomaban las decisiones públicas en asambleas directas.',
+        'opciones': {
+            'a': 'El modelo original y más acabado de la participación ciudadana sin representantes se gestó en el Senado Romano durante el periodo de expansión republicana.',
+            'b': 'La democracia en su forma autogobernante más pura nació y alcanzó su apogeo en las ciudades-Estado de la Grecia clásica, específicamente en la Atenas del siglo V a.C. bajo el liderazgo de Pericles.',
+            'c': 'El concepto de asamblea soberana universal cobró vida operativa por primera vez durante la consolidación de la Revolución Francesa de 1789.',
+            'd': 'El modelo asambleísta puro tiene su origen dogmático en las colonias fundacionales de Nueva Inglaterra antes de la redacción de la Constitución de los Estados Unidos.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'El autor aborda la evolución de la participación señalando: "La democracia nació en las ciudades-Estado de la Grecia clásica, en el siglo V antes de Cristo. Alcanzó su forma más acabada en la ciudad de Atenas, en la época de Pericles... fenómeno propio de una sociedad homogénea que favorecía las relaciones directas".',
+        'nota_oro': 'El paradigma fundacional de la democracia directa, entendido como autogobierno no representativo, descansa históricamente en la praxis asamblearia de la polis ateniense clásica.'
+    },
+    {
+        'id': 10,
+        'tema': 'El Paradigma de la "Democracia Autogobernante"',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En un simposio sobre calidad ciudadana, un politólogo sostiene que el horizonte ideal a largo plazo de los movimientos sociales es alcanzar el estatus de "democracia autogobernante". Una consejera del INE replica requiriendo la precisión teórica de dicho concepto.',
+        'opciones': {
+            'a': 'El concepto describe a un sistema en el que las autoridades electorales ejercen plena rectoría económica y presupuestal sin injerencia de las tesorerías ejecutivas.',
+            'b': 'Hace referencia a la doctrina jurídica del municipio libre, donde los ayuntamientos ostentan autonomía recaudatoria absoluta frente al pacto federal.',
+            'c': 'El concepto se refiere a la modalidad de gobierno donde el pueblo participa de manera continua en el ejercicio directo del poder; deliberando y decidiendo los asuntos públicos en asamblea sin alienar su voluntad en representantes.',
+            'd': 'El concepto alude a la conquista de los derechos cívicos que permite a cualquier ciudadano postularse por la vía independiente, sin necesidad de tutela partidista.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Jean-François Prud\'homme define en el Cuaderno 15: "La democracia directa se refiere a una forma de gobierno en la cual el pueblo participa de manera continua en el ejercicio directo del poder... Se trata de una democracia autogobernante. Esto significa que el pueblo, reunido en asamblea, delibera y decide en torno a los asuntos públicos".',
+        'nota_oro': 'Teóricamente, la "democracia autogobernante" es la expresión sustantiva de la democracia directa pura: la retención e imperativo ejercicio del poder de decisión estatal por la asamblea ininterrumpida de ciudadanos.'
+    }
+]

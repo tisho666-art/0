@@ -1,0 +1,453 @@
+# BLOQUE TEMÁTICO: LEY GENERAL DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES (LGIPE)
+TEMA_LGIPE = [
+    {
+        'id': 1,
+        'tema': 'Sesiones de las Juntas Distritales Ejecutivas',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Durante el mes de enero del año de la elección, el Vocal Ejecutivo convoca a sesión ordinaria de la Junta Distrital para el día 25. El Vocal de Organización argumenta que las sesiones ordinarias deben realizarse obligatoriamente la primera semana de cada mes según los acuerdos del Consejo General.',
+        'opciones': {
+            'a': 'El Vocal de Organización tiene razón, las sesiones deben ser la primera semana del mes.',
+            'b': 'Las Juntas Distritales Ejecutivas sesionarán por lo menos una vez al mes, sin especificarse una semana exacta en la ley para las ordinarias.',
+            'c': 'Durante el proceso electoral, las Juntas Distritales sesionan permanentemente cada 15 días.',
+            'd': 'La sesión debe ser convocada por el Vocal Secretario, no por el Vocal Ejecutivo.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 72, numeral 2 de la LGIPE: "Las Juntas Distritales Ejecutivas sesionarán por lo menos una vez al mes, bajo la presidencia del Vocal Ejecutivo".',
+        'nota_oro': 'La ley exige al menos una sesión mensual de la Junta Distrital Ejecutiva, sin restringir legalmente la semana específica.'
+    },
+    {
+        'id': 2,
+        'tema': 'Instalación de Casilla - Sustituciones a las 8:15 a.m.',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'A las 8:15 a.m. del día de la Jornada Electoral, en la casilla 1245 Básica solo se encuentran presentes el Presidente y un Escrutador propietarios. Ante la fila de votantes, el Presidente decide designar a dos representantes de partido para cubrir las vacantes de Secretario y el otro Escrutador.',
+        'opciones': {
+            'a': 'La decisión es correcta para garantizar la rápida apertura de la casilla y el derecho al voto.',
+            'b': 'Es inválido; debe recorrer el escalafón primero con los suplentes generales, y si no están, tomar ciudadanos de la fila, nunca representantes de partido.',
+            'c': 'El Presidente debe llamar a la Junta Distrital para que envíe Capacitadores Asistentes Electorales a fungir como funcionarios.',
+            'd': 'Es válido siempre y cuando los representantes de partido pertenezcan a coaliciones diferentes para garantizar imparcialidad.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 274, numeral 3 de la LGIPE: "Los nombramientos que se hagan conforme a lo dispuesto en el párrafo 1 de este artículo no podrán recaer, bajo ninguna circunstancia, en los representantes de los partidos políticos o de Candidatos Independientes".',
+        'nota_oro': 'Está estrictamente prohibido habilitar a representantes de partidos políticos o candidatos independientes como funcionarios de mesa directiva de casilla.'
+    },
+    {
+        'id': 3,
+        'tema': 'Ubicación de Casillas - Inmuebles Prohibidos',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'El Consejo Distrital aprueba ubicar una casilla en un local comercial que, durante la semana, funciona como restaurante y bar. El propietario asegura que el día de la elección cerrará la barra y no venderá alcohol.',
+        'opciones': {
+            'a': 'Es legal si el propietario firma una carta compromiso ante el Vocal de Organización Electoral de no vender alcohol.',
+            'b': 'Es ilegal; la ley prohíbe expresamente instalar casillas en establecimientos fabriles, templos o locales destinados al expendio de bebidas embriagantes.',
+            'c': 'Es válido porque se prioriza el fácil y libre acceso de los electores, siendo irrelevante el uso comercial previo.',
+            'd': 'Solo es ilegal si el local está ubicado a menos de 50 metros de un cuartel militar o una oficina de partido.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 255, numeral 1, inciso d) de la LGIPE: "No ser establecimientos fabriles, templos o locales destinados al expendio de bebidas embriagantes".',
+        'nota_oro': 'La prohibición de ubicar casillas en locales de expendio de bebidas embriagantes es absoluta, independientemente de si operan o no el día de la jornada.'
+    },
+    {
+        'id': 4,
+        'tema': 'Casillas Especiales - Límite de Boletas',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En una casilla especial ubicada en una central camionera, a las 14:00 horas se terminan las boletas. Un grupo de ciudadanos exige que el Presidente de casilla solicite más boletas a la Junta Distrital, argumentando su derecho constitucional al voto.',
+        'opciones': {
+            'a': 'El Presidente de la casilla debe solicitar un bloque extra de 500 boletas a la sede distrital.',
+            'b': 'El Presidente debe levantar un acta de incidentes y remitir a los votantes a otra casilla especial, pues el número de boletas por casilla especial no será mayor a 1,500.',
+            'c': 'Se permite que los ciudadanos voten en hojas en blanco firmadas por los representantes de partido.',
+            'd': 'El Consejo Distrital puede autorizar el uso de boletas sobrantes de casillas contiguas para abastecer a la especial.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 258, numeral 1 de la LGIPE: "El número de boletas que se entreguen a las mesas directivas de las casillas especiales será un máximo de 1,500".',
+        'nota_oro': 'Las casillas especiales tienen un límite legal inamovible de 1,500 boletas, sin posibilidad de reabastecimiento durante la jornada.'
+    },
+    {
+        'id': 5,
+        'tema': 'Cierre Anticipado de Votación',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'A las 16:30 horas, el Secretario de la casilla constata en la Lista Nominal que el 100% de los electores inscritos ya han emitido su voto. El Presidente consulta si puede cerrar la casilla.',
+        'opciones': {
+            'a': 'Debe esperar obligatoriamente hasta las 18:00 horas por si llega algún elector con resolución del Tribunal.',
+            'b': 'Puede cerrar la votación antes de las 18:00 horas, dejando constancia en el acta correspondiente de que votaron todos los inscritos.',
+            'c': 'Solo puede cerrar si los representantes de todos los partidos políticos firman de conformidad.',
+            'd': 'Debe llamar al INE para solicitar autorización de cierre anticipado a través del CAE.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 277, numeral 2 de la LGIPE: "Podrá cerrarse antes de la hora fijada en el párrafo anterior, sólo cuando el presidente y el secretario certifiquen que hubieren votado todos los electores incluidos en la lista nominal correspondiente".',
+        'nota_oro': 'El cierre de casilla antes de las 18:00 horas es legal única y exclusivamente cuando ha votado el 100% de la lista nominal.'
+    },
+    {
+        'id': 6,
+        'tema': 'Traslado de Paquetes Electorales - Tiempos',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Una casilla ubicada en una cabecera municipal (zona urbana) concluye su escrutinio a las 22:00 horas. El paquete llega al Consejo Distrital al día siguiente a las 14:00 horas. El partido perdedor exige la nulidad por ruptura de la cadena de custodia debido al tiempo excesivo.',
+        'opciones': {
+            'a': 'El paquete está en tiempo porque la ley otorga hasta 24 horas para zonas urbanas.',
+            'b': 'El paquete es extemporáneo, pues la ley establece que en poblaciones urbanas la entrega debe hacerse inmediatamente.',
+            'c': 'El paquete es extemporáneo porque el plazo máximo en cabecera distrital es de 12 horas, independientemente del tipo de población.',
+            'd': 'El paquete está en tiempo si el CAE reportó tránsito denso en el SIJE.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 299, numeral 1, inciso a) de la LGIPE: "Inmediatamente, cuando se trate de casillas ubicadas en la cabecera del distrito" y b) "Hasta 12 horas cuando se trate de casillas urbanas ubicadas fuera de la cabecera...".',
+        'nota_oro': 'Los tiempos de entrega de paquetes electorales son categóricos: inmediatamente (cabecera distrital), 12 horas (urbano fuera de cabecera) y 24 horas (rural).'
+    },
+    {
+        'id': 7,
+        'tema': 'Inicio de los Cómputos Distritales',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'El lunes posterior al día de la elección, la Junta Distrital ya tiene todos los paquetes electorales en bodega. El representante de un partido solicita iniciar el cómputo distrital ese mismo día para calmar la tensión social.',
+        'opciones': {
+            'a': 'Se puede iniciar el cómputo el lunes si hay un acuerdo de las dos terceras partes del Consejo Distrital.',
+            'b': 'Es ilegal; los Consejos Distritales celebrarán sesión a partir de las 8:00 horas del miércoles siguiente al día de la jornada electoral para hacer el cómputo.',
+            'c': 'Es válido iniciar los trabajos preparatorios de cómputo, pero las constancias se entregan hasta el domingo.',
+            'd': 'Debe esperarse al martes a las 10:00 horas, una vez que el PREP cierre operaciones formalmente.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 311, numeral 1 de la LGIPE: "Los consejos distritales celebrarán sesión a partir de las 8:00 horas del miércoles siguiente al día de la jornada electoral, para hacer el cómputo de cada una de las elecciones".',
+        'nota_oro': 'Los cómputos distritales tienen un inicio inamovible fijado por ley: el miércoles siguiente al día de la elección a las 8:00 horas.'
+    },
+    {
+        'id': 8,
+        'tema': 'Recuento Total Distrital - Causal del 1%',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Finalizado el cómputo distrital de diputados, la diferencia entre el primer y segundo lugar es del 0.8%. El representante del partido en segundo lugar no solicita el recuento total. El Presidente del Consejo ordena de oficio recontar todos los paquetes.',
+        'opciones': {
+            'a': 'Es correcto; el recuento total procede de oficio siempre que la diferencia sea igual o menor a 1%.',
+            'b': 'Es incorrecto; el recuento total por diferencia del 1% solo procede cuando existe petición expresa del representante del partido que postuló al segundo lugar.',
+            'c': 'Es incorrecto; el recuento por diferencia de 1% aplica solo si el número de votos nulos es mayor a la diferencia entre los punteros.',
+            'd': 'Es correcto, pero requiere la autorización previa y por escrito de la Junta Local Ejecutiva.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 311, numeral 2 de la LGIPE: "Si al término del cómputo se establece que la diferencia entre el candidato presuntamente ganador y el ubicado en segundo lugar es igual o menor a un punto porcentual, y existe la petición expresa del representante del partido que postuló al segundo lugar, el consejo distrital deberá proceder a realizar el recuento de votos en la totalidad de las casillas".',
+        'nota_oro': 'El recuento total por diferencia menor al 1% no es de oficio; es a petición expresa de parte (el segundo lugar).'
+    },
+    {
+        'id': 9,
+        'tema': 'Propaganda en Equipamiento Urbano',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un candidato a Senador ordena colocar lonas en los postes de semáforos y puentes peatonales de un distrito, argumentando que dichos elementos no dañan el pavimento ni obstruyen la visibilidad.',
+        'opciones': {
+            'a': 'Está permitido siempre que utilicen materiales biodegradables y no tapen las señales de tráfico.',
+            'b': 'Está prohibido colgar, fijar o pintar propaganda electoral en elementos del equipamiento urbano.',
+            'c': 'Está permitido bajo licencia del Ayuntamiento correspondiente y el pago de derechos.',
+            'd': 'Solo se prohíbe en puentes vehiculares, siendo los puentes peatonales espacios de libre expresión.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 250, numeral 1, inciso a) de la LGIPE: "No podrá colgarse, fijarse o pintarse en elementos del equipamiento urbano, carretero o ferroviario, ni en accidentes geográficos...".',
+        'nota_oro': 'La prohibición de colocar propaganda en equipamiento urbano (postes, semáforos, puentes) es categórica en la legislación electoral federal.'
+    },
+    {
+        'id': 10,
+        'tema': 'Sustitución de Candidatos por Renuncia',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Faltando 25 días para la elección, el candidato propietario a Diputado Federal renuncia por motivos personales. El partido solicita de inmediato al INE su sustitución en las boletas electorales.',
+        'opciones': {
+            'a': 'Se autoriza la sustitución en las boletas porque la solicitud se hace antes de los 15 días previos a la jornada.',
+            'b': 'El partido puede sustituir al candidato, pero no se imprimirán nuevas boletas porque no se solicitaron dentro del plazo aplicable, y los votos contarán para el sustituto.',
+            'c': 'La renuncia no procede faltando menos de 30 días, por lo que el suplente asume la candidatura y su nombre se imprime en las boletas.',
+            'd': 'La renuncia debe ser ratificada ante notario público o la Junta Distrital, y el Consejo General cancelará el registro sin derecho a sustitución.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 241, numeral 1 de la LGIPE: "Para la sustitución de candidatos, los partidos políticos y coaliciones lo solicitarán por escrito al Consejo General...". Artículo 267: "No habrá modificación a las boletas en caso de cancelación del registro o sustitución de uno o más candidatos, si éstas ya estuvieran impresas... En todo caso, los votos contarán para los partidos políticos y los candidatos que estuviesen legalmente registrados...". (Nota: Las renuncias sólo proceden para sustitución si se presentan antes de los 20 días anteriores a la elección según Art. 241.1.b, pero la boleta no se cambia)',
+        'nota_oro': 'Dentro de los 20 días anteriores a la elección, los partidos no pueden sustituir candidatos por renuncia (solo fallecimiento o inhabilitación); pero incluso si procediera en tiempo, las boletas impresas no se reimprimen.'
+    },
+    {
+        'id': 11,
+        'tema': 'Requisitos de Capacitador Asistente Electoral (CAE)',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'La Junta Distrital evalúa los expedientes de aspirantes a CAE. Un aspirante obtuvo la calificación más alta, pero confiesa haber militado en un partido político hasta hace un año y medio. Su expediente es aprobado por el Vocal de Capacitación.',
+        'opciones': {
+            'a': 'Es correcto, la prohibición de militancia aplica únicamente para el año inmediato en que se realiza la elección.',
+            'b': 'Es ilegal; la ley exige no militar en ningún partido político ni haber participado activamente en alguna campaña electoral en el último año.',
+            'c': 'Es ilegal, la ley prohíbe la contratación si ha militado en algún partido en los últimos 3 años.',
+            'd': 'Es correcto si el aspirante firma una renuncia formal a su militancia ante la Junta Distrital y el OPLE.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 303, numeral 3, inciso g) de la LGIPE: "No militar en ningún partido político, ni haber participado activamente en alguna campaña electoral en el último año".',
+        'nota_oro': 'Para ser designado CAE o SE, el requisito de no militancia abarca el último año (12 meses) previo a su contratación.'
+    },
+    {
+        'id': 12,
+        'tema': 'Resguardo de Credenciales para Votar',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Es 15 de marzo del año de la elección (después del cierre de campaña de actualización) y cientos de ciudadanos no han acudido a recoger su credencial. El Vocal del Registro Federal de Electores sugiere mantenerlas en los Módulos por si acuden más tarde.',
+        'opciones': {
+            'a': 'Es correcto, las credenciales deben estar a disposición del ciudadano hasta el día previo a la jornada electoral.',
+            'b': 'Es ilegal; las credenciales que no sean extraídas por sus titulares deberán ser resguardadas en un lugar seguro y se pondrán a disposición hasta pasado el día de la elección.',
+            'c': 'Las credenciales no recogidas se anulan permanentemente y el ciudadano es dado de baja del Padrón Electoral.',
+            'd': 'Se entregan a los representantes de partido para que coadyuven en la localización y entrega a los ciudadanos.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 136, numeral 6 de la LGIPE: "Las credenciales para votar con fotografía que no sean extraídas por sus titulares en los plazos correspondientes, se resguardarán en el lugar que la Junta Local Ejecutiva acuerde... y se pondrán nuevamente a disposición... una vez concluida la jornada electoral".',
+        'nota_oro': 'Toda credencial no recogida en el plazo de actualización debe resguardarse formalmente en bóveda o lugar seguro, imposibilitando su entrega durante el proceso electoral.'
+    },
+    {
+        'id': 13,
+        'tema': 'Acreditación de Observadores Electorales',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Dos ciudadanas presentan su solicitud como observadoras electorales ante el Consejo Local en abril del año de la elección. El Vocal de Organización propone no acreditarlas porque omitieron incluir una fotografía tamaño infantil a color.',
+        'opciones': {
+            'a': 'La propuesta es correcta; la falta de fotografía invalida el proceso de identificación oficial.',
+            'b': 'Es incorrecto negar el registro de inmediato; se debe requerir a las ciudadanas para que subsanen la omisión fotográfica.',
+            'c': 'Las solicitudes de observadores se presentan únicamente ante la Junta Distrital, por lo que presentarla en el Consejo Local ya era causal de improcedencia.',
+            'd': 'Los requisitos de ley para observadores son: solicitud, datos de identificación y escrito de no vínculos partidistas; la ley exige dos fotografías, por lo que el Consejo Local o Distrital debe requerir al ciudadano o facilitar la toma de la misma.'
+        },
+        'respuesta_correcta': 'd',
+        'fundamentación': 'Artículo 217, numeral 1, inciso d), fracción III de la LGIPE: (Requisitos) Escrito de solicitud, datos de identificación, manifestación de no ser militante y dos fotografías tamaño infantil. Si falta, debe haber requerimiento, pero el registro se aprueba por los consejos locales o distritales.',
+        'nota_oro': 'La solicitud de observador electoral exige dos fotografías tamaño infantil; presentarla ante consejos locales o distritales es válido, y la omisión de un requisito debe prevenirse, no desecharse de plano.'
+    },
+    {
+        'id': 14,
+        'tema': 'Representantes de Partido en Casilla - Número',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un partido político nacional registra a tres representantes propietarios y tres suplentes ante una mesa directiva de casilla para la elección federal.',
+        'opciones': {
+            'a': 'Es correcto, la ley permite hasta tres representantes por elección a nivel federal.',
+            'b': 'Es ilegal; los partidos políticos solo pueden acreditar a dos representantes propietarios y un suplente por cada casilla.',
+            'c': 'Es ilegal; la ley permite máximo a un representante propietario y un suplente en la mesa directiva de casilla cuando solo hay elección federal.',
+            'd': 'Es válido siempre y cuando se registren al menos 15 días antes ante el Consejo Distrital.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 259, numeral 1 de la LGIPE: "Los partidos políticos... tendrán derecho a nombrar dos representantes propietarios y un suplente, ante cada mesa directiva de casilla, y representantes generales propietarios".',
+        'nota_oro': 'La conformación máxima de representantes de casilla por partido es inamovible: 2 propietarios y 1 suplente para elección federal.'
+    },
+    {
+        'id': 15,
+        'tema': 'Orden del Escrutinio y Cómputo',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'En una casilla donde hubo elecciones para Presidente, Senadores y Diputados, el Presidente de la casilla ordena iniciar el escrutinio primero con las boletas de Diputados, ya que son más fáciles de clasificar.',
+        'opciones': {
+            'a': 'Es correcto si hay consenso con los representantes de partido en la casilla.',
+            'b': 'Es ilegal; el escrutinio y cómputo de cada elección se debe hacer en un orden estricto: primero Presidente, luego Senadores, y al final Diputados.',
+            'c': 'Es ilegal; el orden normativo es Diputados, Senadores y Presidente, para asegurar de lo local a lo nacional.',
+            'd': 'Es una decisión discrecional del Secretario de la mesa directiva de casilla.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 289, numeral 1 de la LGIPE: "El escrutinio y cómputo de cada elección se realizará conforme a las reglas siguientes: a) Presidente de los Estados Unidos Mexicanos; b) Senadores, y c) Diputados".',
+        'nota_oro': 'El orden del escrutinio en elecciones federales concurrentes es jerárquico descendente: Presidente, Senadores y Diputados, sin excepciones.'
+    },
+    {
+        'id': 16,
+        'tema': 'Boletas Sobrantes en Casilla',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Concluido el horario de votación, el Secretario de la casilla toma las boletas que no fueron utilizadas por los electores y las introduce directamente a un sobre especial sin hacerles ninguna marca, argumentando que rayarlas ensucia el paquete.',
+        'opciones': {
+            'a': 'El procedimiento es legal mientras se asiente el número de boletas sobrantes en el acta de escrutinio.',
+            'b': 'Es ilegal; el Secretario debe inutilizar las boletas sobrantes por medio de dos rayas diagonales con tinta antes de guardarlas.',
+            'c': 'Es ilegal; las boletas sobrantes deben romperse en dos partes y entregarse al CAE.',
+            'd': 'Es opcional; inutilizar las boletas es una recomendación del manual, no un mandato de la LGIPE.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 290, numeral 1, inciso a) de la LGIPE: "El secretario de la mesa directiva de casilla contará las boletas sobrantes y las inutilizará por medio de dos rayas diagonales con tinta...".',
+        'nota_oro': 'Las boletas sobrantes deben ser invariablemente canceladas con dos rayas diagonales de tinta por el Secretario de la casilla.'
+    },
+    {
+        'id': 17,
+        'tema': 'Incidentes en Casilla - Firmas',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Ocurre un altercado en la fila de votación a las 11:00 am. El Secretario redacta el acta de incidentes, pero los representantes de los partidos políticos se niegan a firmarla argumentando que los hechos ocurrieron afuera, no adentro.',
+        'opciones': {
+            'a': 'El acta pierde validez y debe anularse el folio.',
+            'b': 'El Presidente de la casilla debe obligar a los representantes a firmar, solicitando apoyo de la fuerza pública.',
+            'c': 'La falta de firma de los representantes no invalidará el acto, dejándose constancia de la negativa en el propio documento.',
+            'd': 'El acta de incidentes solo requiere la firma del Presidente y del ciudadano que provocó el altercado.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 283, numeral 2 de la LGIPE: (Relacionado con la firma de actas en general por representantes) "...la falta de firma de los representantes de los partidos políticos o, en su caso, de Candidatos Independientes no invalidará el acta, debiendo asentar tal circunstancia el secretario de la mesa directiva".',
+        'nota_oro': 'La negativa de firma de los representantes partidistas en actas de casilla no genera nulidad; únicamente obliga al Secretario a asentar dicha negativa.'
+    },
+    {
+        'id': 18,
+        'tema': 'Causas de Fuerza Mayor - No Instalación de Casilla',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'A las 10:30 a.m. del día de la elección, el Consejo Distrital reporta que, debido a un bloqueo carretero por manifestantes ajenos al proceso, es materialmente imposible que los funcionarios y el material lleguen a instalar la casilla 2450.',
+        'opciones': {
+            'a': 'El Consejo Distrital tomará las medidas para que la casilla se instale en otro distrito colindante.',
+            'b': 'Se debe reportar a la Junta Local, quien declarará la elección del distrito como anulada preventivamente.',
+            'c': 'Los ciudadanos de esa sección pierden su derecho a votar y el incidente se turna a la FEPADE.',
+            'd': 'Se levanta el acta correspondiente por el Consejo Distrital indicando la causa justificada de no instalación.'
+        },
+        'respuesta_correcta': 'd',
+        'fundamentación': 'Artículo 273, numeral 6 de la LGIPE: "En caso de que no pudiera instalarse la casilla a las 11:00 horas, o en cualquier momento... el Consejo Distrital tomará las medidas... En su caso, el Consejo Distrital dejará constancia en actas de las causas de no instalación".',
+        'nota_oro': 'Ante la imposibilidad material de instalar una casilla por causas comprobadas de fuerza mayor, el Consejo Distrital solo puede certificar el hecho en acta; no anula de oficio la elección ni improvisa casillas fuera del territorio.'
+    },
+    {
+        'id': 19,
+        'tema': 'Listas Nominales Definitivas',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'El representante del partido "Equidad" ante el Consejo Distrital solicita al Vocal del Registro Federal de Electores que elimine a 10 ciudadanos de la Lista Nominal definitiva, argumentando que tiene pruebas de que ya fallecieron.',
+        'opciones': {
+            'a': 'El Vocal debe proceder a la baja de inmediato para evitar usurpación de identidad en la jornada.',
+            'b': 'Las listas nominales definitivas son inalterables en ese punto del proceso electoral; la observación de fallecimiento debió realizarse en el plazo de exhibición de listas preliminares.',
+            'c': 'El Vocal debe entregar una fe de erratas al Presidente de casilla para que impida votar a esos 10 ciudadanos.',
+            'd': 'La depuración por defunción solo procede si el partido entrega las actas de defunción originales el día de la jornada electoral.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 152, numeral 1 de la LGIPE: "Aprobado el padrón electoral en los términos del artículo 149 de esta Ley y las listas nominales de electores... no podrán modificarse sino en virtud de resoluciones del Tribunal Electoral".',
+        'nota_oro': 'Una vez declaradas definitivas, las Listas Nominales son inalterables administrativamente, salvo resolución jurisdiccional o trámite previsto en plazos.'
+    },
+    {
+        'id': 20,
+        'tema': 'Votación de Representantes de Partido',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'El día de la jornada, un representante de partido acreditado ante la casilla 300 Básica exige votar en ella, a pesar de que su domicilio y sección corresponden al distrito electoral contiguo en el mismo municipio.',
+        'opciones': {
+            'a': 'Se le permite votar para todas las elecciones federales, inscribiendo su nombre al final de la Lista Nominal de esa casilla.',
+            'b': 'Se le niega el voto, ya que los representantes de partido solo pueden votar si pertenecen a la sección electoral de la casilla o, como excepción especial, si pertenecen al mismo distrito.',
+            'c': 'Se le permite votar únicamente para Presidente de la República y Senadores, ya que su sección pertenece a otro Distrito electoral.',
+            'd': 'El Presidente de casilla debe llamar al INE para darlo de alta en el SIJE como voto extraterritorial.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 279, numeral 5 de la LGIPE: "Los representantes de los partidos políticos... podrán ejercer su derecho de voto en la casilla en la que estén acreditados... Si el representante está acreditado fuera de su distrito, sólo podrá votar por Presidente y Senadores o Gobernador". (Nota: Si su credencial es de otro distrito, no vota por diputado de MR).',
+        'nota_oro': 'Los representantes de partido que fungen en casillas fuera de su distrito originario sufren restricciones geográficas en su sufragio, no pudiendo votar para diputados de mayoría relativa.'
+    },
+    {
+        'id': 21,
+        'tema': 'Debates Electorales',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'El Consejo General del INE aprueba realizar un tercer debate obligatorio para los candidatos a la Presidencia de la República. El equipo de un candidato impugna alegando que la ley solo exige uno.',
+        'opciones': {
+            'a': 'El equipo tiene razón; el INE solo tiene atribución legal para organizar un debate obligatorio.',
+            'b': 'El equipo se equivoca; el Consejo General organizará dos debates obligatorios entre todos los candidatos a la Presidencia de la República.',
+            'c': 'El equipo tiene razón; la realización de debates es enteramente voluntaria y no puede obligarse bajo ninguna circunstancia.',
+            'd': 'El equipo se equivoca; la ley exige mínimo cuatro debates presidenciales transmitidos en cadena nacional.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 218, numeral 1 de la LGIPE: "El Consejo General organizará dos debates obligatorios entre todos los candidatos a la Presidencia de la República...".',
+        'nota_oro': 'La LGIPE impone la organización ineludible de exactamente dos debates presidenciales obligatorios por parte del Consejo General.'
+    },
+    {
+        'id': 22,
+        'tema': 'Votación sin Credencial para Votar',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un ciudadano se presenta a la casilla a votar. Su nombre aparece en la Lista Nominal, pero no lleva su Credencial para Votar. Presenta un pasaporte vigente y una carta de la Junta Distrital certificando que sufrió un robo con violencia la noche anterior.',
+        'opciones': {
+            'a': 'El Presidente de casilla debe permitir el voto bajo la causal de excepción por caso fortuito, reteniendo copia del pasaporte.',
+            'b': 'Se permite el voto porque aparece en la Lista Nominal y tiene identificación oficial vigente con fotografía.',
+            'c': 'Se le prohíbe sufragar; ningún ciudadano podrá votar sin exhibir su Credencial para Votar, salvo que presente copia certificada de una resolución del Tribunal Electoral.',
+            'd': 'Se le permite votar únicamente si los representantes de todos los partidos firman de conformidad en el acta de incidentes.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 278, numeral 1 de la LGIPE: "Los electores votarán en el orden en que se presenten ante la mesa directiva de casilla, debiendo mostrar su credencial para votar con fotografía o, en su caso, la resolución del Tribunal Electoral...". Numeral 2: "Los presidentes de casilla permitirán emitir su voto a aquellos ciudadanos que... presenten resolución favorable del Tribunal".',
+        'nota_oro': 'La Credencial para Votar es indispensable e insustituible por otras identificaciones oficiales (pasaporte, licencia); la única excepción válida es la copia certificada de una resolución jurisdiccional.'
+    },
+    {
+        'id': 23,
+        'tema': 'Duración de las Campañas Electorales',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En un año donde solo se renueva la Cámara de Diputados, el Consejo General estipula que las campañas duren 90 días para que los candidatos a diputados tengan mayor exposición mediática.',
+        'opciones': {
+            'a': 'Es correcto, la ley establece un mínimo de 90 días para cualquier campaña federal.',
+            'b': 'Es ilegal; las campañas electorales para diputados, cuando solamente se elige la Cámara de Diputados, tendrán una duración de 60 días.',
+            'c': 'Es ilegal; las campañas intermedias deben durar exactamente 45 días.',
+            'd': 'Es correcto siempre que los partidos políticos y el INE lo acuerden unánimemente en sesión.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 251, numeral 2 de la LGIPE: "Las campañas electorales para diputados, en el año en que solamente se renueve la Cámara respectiva, tendrán una duración de sesenta días".',
+        'nota_oro': 'El marco normativo es estricto en la duración de campañas: 90 días para elecciones con Presidente y 60 días para elecciones intermedias (sólo Diputados).'
+    },
+    {
+        'id': 24,
+        'tema': 'Destrucción de Credenciales Devueltas',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'El Módulo de Atención Ciudadana reporta que ha acumulado 1,000 credenciales de formatos antiguos devueltas por los ciudadanos al recibir la nueva. El responsable del módulo decide triturarlas in situ con una máquina de oficina para liberar espacio.',
+        'opciones': {
+            'a': 'Es correcto, porque el módulo tiene la obligación de resguardar el espacio y evitar el robo de formatos obsoletos.',
+            'b': 'Es ilegal; las credenciales devueltas por canje deben ser inutilizadas de inmediato, pero su destrucción y lectura final procede bajo el control de las comisiones distritales o locales de vigilancia.',
+            'c': 'Es ilegal; los formatos antiguos deben ser donados a las OPLEs para simulacros electorales.',
+            'd': 'Es legal siempre que envíe una memoria fotográfica de la destrucción al Vocal del RFE.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 155, numeral 1 de la LGIPE: "...El Instituto implementará mecanismos que permitan que aquellas Credenciales para Votar devueltas por los ciudadanos... sean inutilizadas en ese momento para evitar su mal uso. Su destrucción se realizará bajo el procedimiento que al efecto apruebe el Instituto, garantizando... lectura y verificación en presencia de las comisiones de vigilancia".',
+        'nota_oro': 'La destrucción del material registral (credenciales canjeadas) no es unilateral del módulo, requiere un protocolo formal auditado por las comisiones de vigilancia de los partidos.'
+    },
+    {
+        'id': 25,
+        'tema': 'Fuerza Pública en la Casilla',
+        'dificultad': 'Baja / Compleja',
+        'escenario': 'Un convoy de la policía estatal armada entra sin permiso a la casilla para "revisar que todo esté en orden". El Presidente de la casilla les exige retirarse.',
+        'opciones': {
+            'a': 'El Presidente comete un delito porque la fuerza pública tiene libre tránsito el día de la jornada.',
+            'b': 'El Presidente actúa correctamente; ninguna autoridad ni fuerza armada puede entrar a la casilla sin solicitud expresa y justificada del Presidente de la mesa directiva.',
+            'c': 'El convoy solo puede entrar si es acompañado por un notario público.',
+            'd': 'La policía debe ser admitida solo si los representantes de partido presentan sospechas de fraude.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 281, numeral 1 de la LGIPE: "El presidente de la mesa directiva de casilla podrá solicitar, en todo tiempo, el auxilio de las fuerzas de seguridad pública a fin de preservar el orden en la casilla y los alrededores...". Numeral 3: "...ninguna autoridad armada podrá acercarse a la casilla, salvo que el presidente... lo solicite".',
+        'nota_oro': 'La inviolabilidad de la casilla está protegida por ley: ninguna corporación armada puede apersonarse sin la solicitud explícita del Presidente de la mesa directiva.'
+    },
+    {
+        'id': 26,
+        'tema': 'Publicación de Encuestas Electorales - Veda',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'Un periódico local publica una encuesta de salida el viernes previo al domingo de la jornada electoral, afirmando que su metodología es 100% científica y está registrada ante el INE.',
+        'opciones': {
+            'a': 'La publicación es válida porque los resultados científicos tienen fuero periodístico.',
+            'b': 'La publicación es ilegal; durante los tres días previos a la elección y hasta el cierre de las casillas, queda estrictamente prohibido publicar resultados de encuestas o sondeos de preferencias.',
+            'c': 'La publicación es ilegal porque las encuestas de salida solo pueden publicarse a partir de las 12:00 del mediodía del domingo de la elección.',
+            'd': 'Es legal si el periódico omite los logotipos de los partidos políticos y usa seudónimos.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 213, numeral 2 de la LGIPE: "Durante los tres días previos a la elección y hasta la hora del cierre de las casillas, queda estrictamente prohibido publicar, difundir o dar a conocer por cualquier medio de comunicación, los resultados de las encuestas o sondeos de opinión...".',
+        'nota_oro': 'Los tres días de veda electoral imponen un silencio absoluto sobre tendencias demoscópicas (encuestas o sondeos) en cualquier medio de difusión.'
+    },
+    {
+        'id': 27,
+        'tema': 'Procedimiento Especial Sancionador - Remisión al TEPJF',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'La Junta Distrital recibe una queja por ubicación de propaganda calumniosa en radio. Tras desahogar la audiencia de pruebas y alegatos, el Vocal Ejecutivo decide archivar el expediente al no encontrar dolo.',
+        'opciones': {
+            'a': 'Es correcto; el Vocal Ejecutivo actúa como juez de primera instancia en el distrito.',
+            'b': 'Es ilegal; el Instituto solo investiga e integra el expediente del Procedimiento Especial Sancionador, y una vez celebrada la audiencia, debe remitirlo de inmediato a la Sala Regional Especializada del TEPJF para su resolución.',
+            'c': 'Es ilegal porque el archivo del expediente debe ser avalado por el Consejo General del INE.',
+            'd': 'Es legal si el quejoso se desiste de la denuncia antes de la clausura de la audiencia.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 473, numeral 1 de la LGIPE: "Celebrada la audiencia, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva o el vocal respectivo de la junta... deberá turnar de inmediato el expediente completo... a la Sala Regional Especializada del Tribunal Electoral".',
+        'nota_oro': 'En el Procedimiento Especial Sancionador, el INE (central o desconcentrado) es únicamente instructor; la resolución del fondo pertenece constitucionalmente al Tribunal Electoral (TEPJF).'
+    },
+    {
+        'id': 28,
+        'tema': 'Nombramiento de Consejeros Distritales',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En noviembre del año anterior a la elección, el Consejo Local designa a los Consejeros Electorales Distritales para dos procesos electorales. Uno de los designados resultó ser Secretario del Ayuntamiento local apenas 6 meses antes.',
+        'opciones': {
+            'a': 'La designación es válida porque el Secretario del Ayuntamiento es un cargo administrativo, no de elección popular.',
+            'b': 'La designación es inválida; para ser Consejero Distrital se requiere no haber sido funcionario público de primer nivel en los últimos cinco años.',
+            'c': 'La designación es inválida; uno de los requisitos es no tener mando superior o ser secretario de nivel municipal, estatal o federal, en el año anterior a la designación.',
+            'd': 'Es válido siempre y cuando el ciudadano solicite una dispensa firmada por el Gobernador del Estado.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 76, numeral 3 en relación con el 66 de la LGIPE: "Para ser consejero electoral distrital se deberán reunir los mismos requisitos que para ser consejero local". Art 66, numeral 1, inciso i): "No ser ni haber sido... Secretario de Gobierno de los ayuntamientos... durante el año previo al día de su designación".',
+        'nota_oro': 'La imparcialidad del Consejo se blinda impidiendo la designación de altos funcionarios gubernamentales (ej. Secretarios de Ayuntamiento) si no se han separado un año antes de la designación.'
+    },
+    {
+        'id': 29,
+        'tema': 'Casillas Extraordinarias',
+        'dificultad': 'Media / Compleja',
+        'escenario': 'En una sección electoral extensa, la cabecera seccional está separada por un río caudaloso de un asentamiento humano con 400 electores. La Junta Distrital propone instalar ahí una casilla adicional para garantizar el derecho al voto.',
+        'opciones': {
+            'a': 'Se debe instalar una casilla contigua en el asentamiento humano.',
+            'b': 'Se debe instalar una casilla extraordinaria, al darse condiciones geográficas que dificultan el acceso a los electores para emitir su voto.',
+            'c': 'Se debe enviar una urna móvil (casilla itinerante) escoltada por el CAE a ese asentamiento.',
+            'd': 'No se hace nada, los electores deben usar sus propios medios para cruzar el río o no votar.'
+        },
+        'respuesta_correcta': 'b',
+        'fundamentación': 'Artículo 253, numeral 3 de la LGIPE: "Cuando las condiciones geográficas de infraestructura o socioculturales de una sección hagan difícil el acceso... podrá acordarse la instalación de varias casillas extraordinarias en lugares que ofrezcan fácil acceso a los electores".',
+        'nota_oro': 'La casilla extraordinaria es la figura legal diseñada específicamente para vencer barreras geográficas, socioculturales o de infraestructura dentro de una misma sección electoral.'
+    },
+    {
+        'id': 30,
+        'tema': 'Atribuciones de la Presidencia del Consejo Distrital',
+        'dificultad': 'Alta / Compleja',
+        'escenario': 'Durante una sesión conflictiva del Consejo Distrital, los representantes de partido impiden sistemáticamente el uso de la voz a los Consejeros Ciudadanos y bloquean la puerta del salón. El Presidente decide ordenar a la fuerza pública el desalojo de los representantes.',
+        'opciones': {
+            'a': 'Es ilegal; el Presidente debe someter a votación del pleno cualquier solicitud de uso de la fuerza pública.',
+            'b': 'Es ilegal; el Presidente carece de mando de fuerza pública y debe suspender la sesión hasta que el INE central negocie con los partidos.',
+            'c': 'Es legal; el Presidente tiene la atribución exclusiva de proveer lo necesario para garantizar el orden en el local del Consejo y solicitar la fuerza pública si es requerido.',
+            'd': 'Es legal solo si interviene previamente un Agente del Ministerio Público en materia electoral.'
+        },
+        'respuesta_correcta': 'c',
+        'fundamentación': 'Artículo 78, numeral 1, inciso c) de la LGIPE: "Proveer lo necesario para que se guarden el orden y la compostura en el local de la junta, y en el en que se celebren las sesiones del Consejo, en su caso, solicitar el auxilio de la fuerza pública".',
+        'nota_oro': 'El Presidente del Consejo Distrital ostenta la facultad unipersonal e inmediata de garantizar el orden del recinto, pudiendo requerir a la fuerza pública sin necesidad de consulta plenaria.'
+    }
+]
