@@ -53,6 +53,7 @@ def init_math_state():
 init_math_state()
 
 def render_sidebar_math():
+    init_math_state()
     st.sidebar.title("🔢 Competencias Matemáticas")
     st.sidebar.markdown("---")
     
